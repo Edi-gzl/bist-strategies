@@ -8,32 +8,32 @@
  ],
  "live_start": "2026-10-02",
  "recorded_from": "2026-10-12",
- "last_session": "2026-11-30",
+ "last_session": "2026-12-01",
  "stats": {
-  "days": 92,
-  "active_days": 91,
-  "total_return": 0.09646101022865672,
+  "days": 93,
+  "active_days": 92,
+  "total_return": 0.09657162413135678,
   "cagr": null,
-  "sharpe": 1.5395572854758717,
+  "sharpe": 1.532866709801745,
   "max_drawdown": -0.060629549728883236,
-  "hit_rate": 0.6043956043956044,
+  "hit_rate": 0.6086956521739131,
   "best_day": 0.0241494701050248,
   "worst_day": -0.0358389639118445,
   "first": "2026-07-22",
-  "last": "2026-11-30"
+  "last": "2026-12-01"
  },
  "stats_live": {
-  "days": 35,
-  "active_days": 34,
-  "total_return": 0.03390462283420881,
+  "days": 36,
+  "active_days": 35,
+  "total_return": 0.03400892588218274,
   "cagr": null,
-  "sharpe": 1.768241871529273,
+  "sharpe": 1.7490416854446809,
   "max_drawdown": -0.037764870241436266,
-  "hit_rate": 0.5882352941176471,
+  "hit_rate": 0.6,
   "best_day": 0.0184623481688868,
   "worst_day": -0.0169922380670846,
   "first": "2026-10-12",
-  "last": "2026-11-30"
+  "last": "2026-12-01"
  },
  "stats_backtest": {
   "days": 57,
@@ -49,17 +49,17 @@
   "last": "2026-10-09"
  },
  "bm_live": {
-  "days": 35,
-  "active_days": 35,
-  "total_return": -0.10770418831290163,
+  "days": 36,
+  "active_days": 36,
+  "total_return": -0.0917471106222133,
   "cagr": null,
-  "sharpe": -2.7651405413829466,
+  "sharpe": -2.2335692327793506,
   "max_drawdown": -0.13128157404210017,
-  "hit_rate": 0.4,
+  "hit_rate": 0.4166666666666667,
   "best_day": 0.04122973,
   "worst_day": -0.03634449,
   "first": "2026-10-12",
-  "last": "2026-11-30"
+  "last": "2026-12-01"
  },
  "bm_backtest": {
   "days": 57,
@@ -717,8 +717,15 @@
    "date": "2026-11-30",
    "ret": -0.0015182915014089,
    "reconstructed": false,
-   "n_trades": 3,
+   "n_trades": 1,
    "bm": -0.00292426
+  },
+  {
+   "date": "2026-12-01",
+   "ret": 0.0001008826594546,
+   "reconstructed": false,
+   "n_trades": 3,
+   "bm": 0.01788317
   }
  ],
  "trades": [
@@ -5883,32 +5890,43 @@
   },
   {
    "date": "2026-11-30",
-   "ticker": "AKSEN",
-   "side": "LONG",
-   "entry_time": "closing auction",
-   "entry_price": 64.7,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
-   "note": "pending (S10c sizing set at execution)"
-  },
-  {
-   "date": "2026-11-30",
    "ticker": "BIMAS",
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 370.75,
+   "exit_time": "opening auction 2026-12-01",
+   "exit_price": 371.25,
+   "ret": 0.00135,
+   "note": "A3: whole long leg in top pick"
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "AKSEN",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 63.8,
    "exit_time": "next opening auction",
    "exit_price": null,
    "ret": null,
    "note": "pending (S10c sizing set at execution)"
   },
   {
-   "date": "2026-11-30",
-   "ticker": "GUBRF",
+   "date": "2026-12-01",
+   "ticker": "ENKAI",
    "side": "LONG",
    "entry_time": "closing auction",
-   "entry_price": 283.5,
+   "entry_price": 81.65,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "note": "pending (S10c sizing set at execution)"
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "HEKTS",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 1.58,
    "exit_time": "next opening auction",
    "exit_price": null,
    "ret": null,

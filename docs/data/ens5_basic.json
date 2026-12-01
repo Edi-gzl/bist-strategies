@@ -8,32 +8,32 @@
  ],
  "live_start": "2026-10-02",
  "recorded_from": "2026-10-12",
- "last_session": "2026-11-30",
+ "last_session": "2026-12-01",
  "stats": {
-  "days": 92,
-  "active_days": 91,
-  "total_return": 0.18621951657937852,
+  "days": 93,
+  "active_days": 92,
+  "total_return": 0.1852721595840392,
   "cagr": null,
-  "sharpe": 2.72066560420561,
+  "sharpe": 2.693063004078175,
   "max_drawdown": -0.06219827627501995,
-  "hit_rate": 0.6373626373626373,
+  "hit_rate": 0.6304347826086957,
   "best_day": 0.026707401254871,
   "worst_day": -0.035592108016108,
   "first": "2026-07-22",
-  "last": "2026-11-30"
+  "last": "2026-12-01"
  },
  "stats_live": {
-  "days": 35,
-  "active_days": 34,
-  "total_return": 0.07776729208095223,
+  "days": 36,
+  "active_days": 35,
+  "total_return": 0.07690654888019521,
   "cagr": null,
-  "sharpe": 3.347167980041324,
+  "sharpe": 3.2635137735435076,
   "max_drawdown": -0.02877072374566736,
-  "hit_rate": 0.6470588235294118,
+  "hit_rate": 0.6285714285714286,
   "best_day": 0.026707401254871,
   "worst_day": -0.0168062324173021,
   "first": "2026-10-12",
-  "last": "2026-11-30"
+  "last": "2026-12-01"
  },
  "stats_backtest": {
   "days": 57,
@@ -49,17 +49,17 @@
   "last": "2026-10-09"
  },
  "bm_live": {
-  "days": 35,
-  "active_days": 35,
-  "total_return": -0.10770418831290163,
+  "days": 36,
+  "active_days": 36,
+  "total_return": -0.0917471106222133,
   "cagr": null,
-  "sharpe": -2.7651405413829466,
+  "sharpe": -2.2335692327793506,
   "max_drawdown": -0.13128157404210017,
-  "hit_rate": 0.4,
+  "hit_rate": 0.4166666666666667,
   "best_day": 0.04122973,
   "worst_day": -0.03634449,
   "first": "2026-10-12",
-  "last": "2026-11-30"
+  "last": "2026-12-01"
  },
  "bm_backtest": {
   "days": 57,
@@ -719,6 +719,13 @@
    "reconstructed": false,
    "n_trades": 3,
    "bm": -0.00292426
+  },
+  {
+   "date": "2026-12-01",
+   "ret": -0.0007986354819648,
+   "reconstructed": false,
+   "n_trades": 3,
+   "bm": 0.01788317
   }
  ],
  "trades": [
@@ -6305,10 +6312,10 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 64.7,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
-   "note": "pending"
+   "exit_time": "opening auction 2026-12-01",
+   "exit_price": 64.1,
+   "ret": -0.00927,
+   "note": ""
   },
   {
    "date": "2026-11-30",
@@ -6316,10 +6323,10 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 370.75,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
-   "note": "pending"
+   "exit_time": "opening auction 2026-12-01",
+   "exit_price": 371.25,
+   "ret": 0.00135,
+   "note": ""
   },
   {
    "date": "2026-11-30",
@@ -6327,6 +6334,39 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 283.5,
+   "exit_time": "opening auction 2026-12-01",
+   "exit_price": 284.25,
+   "ret": 0.00265,
+   "note": ""
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "AKSEN",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 63.8,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "note": "pending"
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "ENKAI",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 81.65,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "note": "pending"
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "HEKTS",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 1.58,
    "exit_time": "next opening auction",
    "exit_price": null,
    "ret": null,
