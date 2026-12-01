@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T06:57:10+00:00",
+ "generated_at": "2026-12-01T07:24:02+00:00",
  "live_start": "2026-10-02",
  "recorded_from": "2026-10-12",
  "last_session": "2026-11-30",
@@ -231,9 +231,9 @@
       "side": "LONG",
       "entry_time": "closing auction",
       "entry_price": 140.2,
-      "exit_time": "next opening auction",
-      "exit_price": null,
-      "ret": null,
+      "exit_time": "opening auction 2026-12-01",
+      "exit_price": 141.0,
+      "ret": 0.00571,
       "residual": 0.02323
      },
      {
@@ -242,9 +242,9 @@
       "side": "LONG",
       "entry_time": "closing auction",
       "entry_price": 315.5,
-      "exit_time": "next opening auction",
-      "exit_price": null,
-      "ret": null,
+      "exit_time": "opening auction 2026-12-01",
+      "exit_price": 316.25,
+      "ret": 0.00238,
       "residual": 0.01583
      },
      {
@@ -253,9 +253,9 @@
       "side": "LONG",
       "entry_time": "closing auction",
       "entry_price": 46.36,
-      "exit_time": "next opening auction",
-      "exit_price": null,
-      "ret": null,
+      "exit_time": "opening auction 2026-12-01",
+      "exit_price": 46.9,
+      "ret": 0.01165,
       "residual": 0.01817
      },
      {
@@ -703,6 +703,6 @@
  "benchmark": {
   "id": "xu100",
   "name": "BIST 100 (XU100)",
-  "last": "2026-11-30"
+  "last": "2026-12-01"
  }
 }

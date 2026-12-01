@@ -6701,9 +6701,9 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 140.2,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
+   "exit_time": "opening auction 2026-12-01",
+   "exit_price": 141.0,
+   "ret": 0.00571,
    "residual": 0.02323
   },
   {
@@ -6712,9 +6712,9 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 315.5,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
+   "exit_time": "opening auction 2026-12-01",
+   "exit_price": 316.25,
+   "ret": 0.00238,
    "residual": 0.01583
   },
   {
@@ -6723,9 +6723,9 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 46.36,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
+   "exit_time": "opening auction 2026-12-01",
+   "exit_price": 46.9,
+   "ret": 0.01165,
    "residual": 0.01817
   },
   {
