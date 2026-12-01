@@ -8,32 +8,32 @@
  ],
  "live_start": "2026-10-02",
  "recorded_from": "2026-10-12",
- "last_session": "2026-11-27",
+ "last_session": "2026-11-30",
  "stats": {
-  "days": 91,
-  "active_days": 90,
-  "total_return": -0.062109233818028575,
+  "days": 92,
+  "active_days": 91,
+  "total_return": -0.039025340792876895,
   "cagr": null,
-  "sharpe": -0.656797091706537,
+  "sharpe": -0.3529557672034306,
   "max_drawdown": -0.1361998812712314,
-  "hit_rate": 0.4888888888888889,
+  "hit_rate": 0.4945054945054945,
   "best_day": 0.04430282798936428,
   "worst_day": -0.046071339409629854,
   "first": "2026-07-23",
-  "last": "2026-11-27"
+  "last": "2026-11-30"
  },
  "stats_live": {
-  "days": 34,
-  "active_days": 33,
-  "total_return": -0.04784375621949333,
+  "days": 35,
+  "active_days": 34,
+  "total_return": -0.024408753266926708,
   "cagr": null,
-  "sharpe": -1.45046005682872,
+  "sharpe": -0.6270895525855034,
   "max_drawdown": -0.11108477215417667,
-  "hit_rate": 0.5454545454545454,
-  "best_day": 0.02223863744304827,
+  "hit_rate": 0.5588235294117647,
+  "best_day": 0.0246125602868692,
   "worst_day": -0.03319357570346615,
   "first": "2026-10-12",
-  "last": "2026-11-27"
+  "last": "2026-11-30"
  },
  "stats_backtest": {
   "days": 57,
@@ -49,17 +49,17 @@
   "last": "2026-10-09"
  },
  "bm_live": {
-  "days": 34,
-  "active_days": 34,
-  "total_return": -0.10508723069814296,
+  "days": 35,
+  "active_days": 35,
+  "total_return": -0.10770418831290163,
   "cagr": null,
-  "sharpe": -2.7286493034739365,
+  "sharpe": -2.7651405413829466,
   "max_drawdown": -0.13128157404210017,
-  "hit_rate": 0.4117647058823529,
+  "hit_rate": 0.4,
   "best_day": 0.04122973,
   "worst_day": -0.03634449,
   "first": "2026-10-12",
-  "last": "2026-11-27"
+  "last": "2026-11-30"
  },
  "bm_backtest": {
   "days": 57,
@@ -712,6 +712,13 @@
    "reconstructed": false,
    "n_trades": 6,
    "bm": 0.02177215
+  },
+  {
+   "date": "2026-11-30",
+   "ret": 0.0246125602868692,
+   "reconstructed": false,
+   "n_trades": 6,
+   "bm": -0.00292426
   }
  ],
  "trades": [
@@ -6628,9 +6635,9 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 63.7,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
+   "exit_time": "opening auction 2026-11-30",
+   "exit_price": 65.55,
+   "ret": 0.02904,
    "residual": 0.05662
   },
   {
@@ -6639,9 +6646,9 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 332.0,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
+   "exit_time": "opening auction 2026-11-30",
+   "exit_price": 334.25,
+   "ret": 0.00678,
    "residual": 0.03605
   },
   {
@@ -6650,9 +6657,9 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 35.54,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
+   "exit_time": "opening auction 2026-11-30",
+   "exit_price": 35.78,
+   "ret": 0.00675,
    "residual": 0.05608
   },
   {
@@ -6687,6 +6694,72 @@
    "exit_price": 32.92,
    "ret": -0.00061,
    "residual": -0.03507
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "GARAN",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 140.2,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "residual": 0.02323
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "THYAO",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 315.5,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "residual": 0.01583
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "TTKOM",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 46.36,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "residual": 0.01817
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "KONTR",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 2.15,
+   "exit_time": "closing auction",
+   "exit_price": 1.98,
+   "ret": 0.07907,
+   "residual": -0.05795
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "VAKBN",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 30.42,
+   "exit_time": "closing auction",
+   "exit_price": 29.74,
+   "ret": 0.02235,
+   "residual": -0.06065
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "YKBNK",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 33.06,
+   "exit_time": "closing auction",
+   "exit_price": 32.74,
+   "ret": 0.00968,
+   "residual": -0.03877
   }
  ],
  "holdings": null
