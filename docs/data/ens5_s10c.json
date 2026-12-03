@@ -12,9 +12,9 @@
  "stats": {
   "days": 94,
   "active_days": 93,
-  "total_return": 0.11885496057618883,
+  "total_return": 0.09963771094987428,
   "cagr": null,
-  "sharpe": 1.8115874699995993,
+  "sharpe": 1.5681951758984796,
   "max_drawdown": -0.060629549728883236,
   "hit_rate": 0.6129032258064516,
   "best_day": 0.0241494701050248,
@@ -25,12 +25,12 @@
  "stats_live": {
   "days": 37,
   "active_days": 36,
-  "total_return": 0.05502093118611717,
+  "total_return": 0.03690008325677563,
   "cagr": null,
-  "sharpe": 2.5655503247595917,
+  "sharpe": 1.863425615311168,
   "max_drawdown": -0.037764870241436266,
   "hit_rate": 0.6111111111111112,
-  "best_day": 0.0203209128838106,
+  "best_day": 0.0184623481688868,
   "worst_day": -0.0169922380670846,
   "first": "2026-10-12",
   "last": "2026-12-02"
@@ -51,9 +51,9 @@
  "bm_live": {
   "days": 37,
   "active_days": 37,
-  "total_return": -0.09444153661218302,
+  "total_return": -0.09443994717395199,
   "cagr": null,
-  "sharpe": -2.2762577910893445,
+  "sharpe": -2.276215335172681,
   "max_drawdown": -0.13128157404210017,
   "hit_rate": 0.40540540540540543,
   "best_day": 0.04122973,
@@ -729,10 +729,10 @@
   },
   {
    "date": "2026-12-02",
-   "ret": 0.0203209128838106,
+   "ret": 0.0027960661675395,
    "reconstructed": false,
-   "n_trades": 3,
-   "bm": -0.00296389
+   "n_trades": 6,
+   "bm": -0.00296214
   }
  ],
  "trades": [
@@ -5971,6 +5971,39 @@
    "exit_price": null,
    "ret": null,
    "note": "pending (S10c sizing set at execution)"
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "ALARK",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 109.0,
+   "exit_time": "closing auction",
+   "exit_price": 109.2,
+   "ret": -0.00183,
+   "note": "short leg halved (momentum streak)"
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "KONTR",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 1.94,
+   "exit_time": "closing auction",
+   "exit_price": 1.93,
+   "ret": 0.00515,
+   "note": "short leg halved (momentum streak)"
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "KRDMD",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 37.18,
+   "exit_time": "closing auction",
+   "exit_price": 36.86,
+   "ret": 0.00861,
+   "note": "short leg halved (momentum streak)"
   }
  ],
  "holdings": null
