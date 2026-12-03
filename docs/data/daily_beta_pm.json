@@ -8,32 +8,32 @@
  ],
  "live_start": "2026-10-02",
  "recorded_from": "2026-10-12",
- "last_session": "2026-12-02",
+ "last_session": "2026-12-03",
  "stats": {
-  "days": 94,
-  "active_days": 93,
-  "total_return": -0.04146155409444119,
+  "days": 95,
+  "active_days": 94,
+  "total_return": -0.03284665092597505,
   "cagr": null,
-  "sharpe": -0.3760671726428708,
+  "sharpe": -0.26985324321353565,
   "max_drawdown": -0.1361998812712314,
-  "hit_rate": 0.4946236559139785,
+  "hit_rate": 0.5,
   "best_day": 0.04430282798936428,
   "worst_day": -0.046071339409629854,
   "first": "2026-07-23",
-  "last": "2026-12-02"
+  "last": "2026-12-03"
  },
  "stats_live": {
-  "days": 37,
-  "active_days": 36,
-  "total_return": -0.02688202178593413,
+  "days": 38,
+  "active_days": 37,
+  "total_return": -0.018136084479384196,
   "cagr": null,
-  "sharpe": -0.6745938877363238,
+  "sharpe": -0.406451832015674,
   "max_drawdown": -0.11108477215417667,
-  "hit_rate": 0.5555555555555556,
+  "hit_rate": 0.5675675675675675,
   "best_day": 0.024612551600594317,
   "worst_day": -0.03319357570346615,
   "first": "2026-10-12",
-  "last": "2026-12-02"
+  "last": "2026-12-03"
  },
  "stats_backtest": {
   "days": 57,
@@ -49,17 +49,17 @@
   "last": "2026-10-09"
  },
  "bm_live": {
-  "days": 37,
-  "active_days": 37,
-  "total_return": -0.09443994717395199,
+  "days": 38,
+  "active_days": 38,
+  "total_return": -0.11232674139378207,
   "cagr": null,
-  "sharpe": -2.276215335172681,
+  "sharpe": -2.6871347679691158,
   "max_drawdown": -0.13128157404210017,
-  "hit_rate": 0.40540540540540543,
+  "hit_rate": 0.39473684210526316,
   "best_day": 0.04122973,
   "worst_day": -0.03634449,
   "first": "2026-10-12",
-  "last": "2026-12-02"
+  "last": "2026-12-03"
  },
  "bm_backtest": {
   "days": 57,
@@ -729,10 +729,17 @@
   },
   {
    "date": "2026-12-02",
-   "ret": 0.008101471290103988,
+   "ret": 0.008101483932415388,
    "reconstructed": false,
    "n_trades": 6,
    "bm": -0.00296214
+  },
+  {
+   "date": "2026-12-03",
+   "ret": 0.008987527914474956,
+   "reconstructed": false,
+   "n_trades": 6,
+   "bm": -0.01975219
   }
  ],
  "trades": [
@@ -6847,9 +6854,9 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 60.7,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
+   "exit_time": "opening auction 2026-12-03",
+   "exit_price": 60.95,
+   "ret": 0.00412,
    "residual": 0.03283
   },
   {
@@ -6858,9 +6865,9 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 143.0,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
+   "exit_time": "opening auction 2026-12-03",
+   "exit_price": 143.7,
+   "ret": 0.0049,
    "residual": 0.02636
   },
   {
@@ -6869,9 +6876,9 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 30.64,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
+   "exit_time": "opening auction 2026-12-03",
+   "exit_price": 30.82,
+   "ret": 0.00587,
    "residual": 0.02925
   },
   {
@@ -6906,6 +6913,72 @@
    "exit_price": 1.93,
    "ret": 0.00515,
    "residual": -0.04904
+  },
+  {
+   "date": "2026-12-03",
+   "ticker": "PGSUS",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 151.3,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "residual": 0.02904
+  },
+  {
+   "date": "2026-12-03",
+   "ticker": "SOKM",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 36.76,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "residual": 0.02615
+  },
+  {
+   "date": "2026-12-03",
+   "ticker": "TKFEN",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 193.2,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "residual": 0.02606
+  },
+  {
+   "date": "2026-12-03",
+   "ticker": "BRSAN",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 674.5,
+   "exit_time": "closing auction",
+   "exit_price": 667.5,
+   "ret": 0.01038,
+   "residual": -0.02237
+  },
+  {
+   "date": "2026-12-03",
+   "ticker": "HEKTS",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 1.48,
+   "exit_time": "closing auction",
+   "exit_price": 1.45,
+   "ret": 0.02027,
+   "residual": -0.05621
+  },
+  {
+   "date": "2026-12-03",
+   "ticker": "SASA",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 1.39,
+   "exit_time": "closing auction",
+   "exit_price": 1.37,
+   "ret": 0.01439,
+   "residual": -0.04119
   }
  ],
  "holdings": null
