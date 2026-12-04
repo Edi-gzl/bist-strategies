@@ -8,32 +8,32 @@
  ],
  "live_start": "2026-10-02",
  "recorded_from": "2026-10-12",
- "last_session": "2026-12-03",
+ "last_session": "2026-12-04",
  "stats": {
-  "days": 95,
-  "active_days": 94,
-  "total_return": 0.19183339498428809,
+  "days": 96,
+  "active_days": 95,
+  "total_return": 0.20334400306230216,
   "cagr": null,
-  "sharpe": 2.7483209399807174,
+  "sharpe": 2.872242515675618,
   "max_drawdown": -0.06219827627501995,
-  "hit_rate": 0.6382978723404256,
+  "hit_rate": 0.6421052631578947,
   "best_day": 0.026707401254871,
   "worst_day": -0.035592108016108,
   "first": "2026-07-22",
-  "last": "2026-12-03"
+  "last": "2026-12-04"
  },
  "stats_live": {
-  "days": 38,
-  "active_days": 37,
-  "total_return": 0.08286791168968888,
+  "days": 39,
+  "active_days": 38,
+  "total_return": 0.09332614199618394,
   "cagr": null,
-  "sharpe": 3.4091407316124855,
+  "sharpe": 3.737322223151482,
   "max_drawdown": -0.02877072374566736,
-  "hit_rate": 0.6486486486486487,
+  "hit_rate": 0.6578947368421053,
   "best_day": 0.026707401254871,
   "worst_day": -0.0168062324173021,
   "first": "2026-10-12",
-  "last": "2026-12-03"
+  "last": "2026-12-04"
  },
  "stats_backtest": {
   "days": 57,
@@ -49,17 +49,17 @@
   "last": "2026-10-09"
  },
  "bm_live": {
-  "days": 38,
-  "active_days": 38,
-  "total_return": -0.11232674139378207,
+  "days": 39,
+  "active_days": 39,
+  "total_return": -0.10953367748557763,
   "cagr": null,
-  "sharpe": -2.6871347679691158,
+  "sharpe": -2.5755441920803075,
   "max_drawdown": -0.13128157404210017,
-  "hit_rate": 0.39473684210526316,
+  "hit_rate": 0.41025641025641024,
   "best_day": 0.04122973,
   "worst_day": -0.03634449,
   "first": "2026-10-12",
-  "last": "2026-12-03"
+  "last": "2026-12-04"
  },
  "bm_backtest": {
   "days": 57,
@@ -740,6 +740,13 @@
    "reconstructed": false,
    "n_trades": 3,
    "bm": -0.01975219
+  },
+  {
+   "date": "2026-12-04",
+   "ret": 0.0096579002790621,
+   "reconstructed": false,
+   "n_trades": 6,
+   "bm": 0.0031465
   }
  ],
  "trades": [
@@ -6458,10 +6465,10 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 59.2,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
-   "note": "pending"
+   "exit_time": "opening auction 2026-12-04",
+   "exit_price": 58.9,
+   "ret": -0.00507,
+   "note": ""
   },
   {
    "date": "2026-12-03",
@@ -6469,10 +6476,10 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 3.85,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
-   "note": "pending"
+   "exit_time": "opening auction 2026-12-04",
+   "exit_price": 3.85,
+   "ret": -0.0,
+   "note": ""
   },
   {
    "date": "2026-12-03",
@@ -6480,10 +6487,76 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 105.9,
+   "exit_time": "opening auction 2026-12-04",
+   "exit_price": 103.1,
+   "ret": -0.02644,
+   "note": ""
+  },
+  {
+   "date": "2026-12-04",
+   "ticker": "ARCLK",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 60.3,
    "exit_time": "next opening auction",
    "exit_price": null,
    "ret": null,
    "note": "pending"
+  },
+  {
+   "date": "2026-12-04",
+   "ticker": "GUBRF",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 288.25,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "note": "pending"
+  },
+  {
+   "date": "2026-12-04",
+   "ticker": "VESTL",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 12.05,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "note": "pending"
+  },
+  {
+   "date": "2026-12-04",
+   "ticker": "BRSAN",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 664.0,
+   "exit_time": "closing auction",
+   "exit_price": 667.0,
+   "ret": -0.00452,
+   "note": ""
+  },
+  {
+   "date": "2026-12-04",
+   "ticker": "TKFEN",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 192.9,
+   "exit_time": "closing auction",
+   "exit_price": 192.1,
+   "ret": 0.00415,
+   "note": ""
+  },
+  {
+   "date": "2026-12-04",
+   "ticker": "VESTL",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 13.08,
+   "exit_time": "closing auction",
+   "exit_price": 12.05,
+   "ret": 0.07875,
+   "note": ""
   }
  ],
  "holdings": null

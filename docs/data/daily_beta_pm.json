@@ -8,32 +8,32 @@
  ],
  "live_start": "2026-10-02",
  "recorded_from": "2026-10-12",
- "last_session": "2026-12-03",
+ "last_session": "2026-12-04",
  "stats": {
-  "days": 95,
-  "active_days": 94,
-  "total_return": -0.03284665092597505,
+  "days": 96,
+  "active_days": 95,
+  "total_return": -0.03986804675529232,
   "cagr": null,
-  "sharpe": -0.26985324321353565,
+  "sharpe": -0.3511488397730158,
   "max_drawdown": -0.1361998812712314,
-  "hit_rate": 0.5,
+  "hit_rate": 0.49473684210526314,
   "best_day": 0.04430282798936428,
   "worst_day": -0.046071339409629854,
   "first": "2026-07-23",
-  "last": "2026-12-03"
+  "last": "2026-12-04"
  },
  "stats_live": {
-  "days": 38,
-  "active_days": 37,
-  "total_return": -0.018136084479384196,
+  "days": 39,
+  "active_days": 38,
+  "total_return": -0.02526427692993416,
   "cagr": null,
-  "sharpe": -0.406451832015674,
+  "sharpe": -0.6035394299180665,
   "max_drawdown": -0.11108477215417667,
-  "hit_rate": 0.5675675675675675,
+  "hit_rate": 0.5526315789473685,
   "best_day": 0.024612551600594317,
   "worst_day": -0.03319357570346615,
   "first": "2026-10-12",
-  "last": "2026-12-03"
+  "last": "2026-12-04"
  },
  "stats_backtest": {
   "days": 57,
@@ -49,17 +49,17 @@
   "last": "2026-10-09"
  },
  "bm_live": {
-  "days": 38,
-  "active_days": 38,
-  "total_return": -0.11232674139378207,
+  "days": 39,
+  "active_days": 39,
+  "total_return": -0.10953367748557763,
   "cagr": null,
-  "sharpe": -2.6871347679691158,
+  "sharpe": -2.5755441920803075,
   "max_drawdown": -0.13128157404210017,
-  "hit_rate": 0.39473684210526316,
+  "hit_rate": 0.41025641025641024,
   "best_day": 0.04122973,
   "worst_day": -0.03634449,
   "first": "2026-10-12",
-  "last": "2026-12-03"
+  "last": "2026-12-04"
  },
  "bm_backtest": {
   "days": 57,
@@ -740,6 +740,13 @@
    "reconstructed": false,
    "n_trades": 6,
    "bm": -0.01975219
+  },
+  {
+   "date": "2026-12-04",
+   "ret": -0.00725985784574884,
+   "reconstructed": false,
+   "n_trades": 6,
+   "bm": 0.0031465
   }
  ],
  "trades": [
@@ -6979,6 +6986,72 @@
    "exit_price": 1.37,
    "ret": 0.01439,
    "residual": -0.04119
+  },
+  {
+   "date": "2026-12-04",
+   "ticker": "AKSEN",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 62.2,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "residual": 0.03383
+  },
+  {
+   "date": "2026-12-04",
+   "ticker": "TOASO",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 248.9,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "residual": 0.0326
+  },
+  {
+   "date": "2026-12-04",
+   "ticker": "TUPRS",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 334.75,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "residual": 0.02474
+  },
+  {
+   "date": "2026-12-04",
+   "ticker": "FROTO",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 66.3,
+   "exit_time": "closing auction",
+   "exit_price": 66.8,
+   "ret": -0.00754,
+   "residual": -0.01847
+  },
+  {
+   "date": "2026-12-04",
+   "ticker": "PETKM",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 14.8,
+   "exit_time": "closing auction",
+   "exit_price": 14.78,
+   "ret": 0.00135,
+   "residual": -0.01856
+  },
+  {
+   "date": "2026-12-04",
+   "ticker": "TUPRS",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 325.5,
+   "exit_time": "closing auction",
+   "exit_price": 334.75,
+   "ret": -0.02842,
+   "residual": -0.04502
   }
  ],
  "holdings": null
