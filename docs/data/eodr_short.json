@@ -5,32 +5,32 @@
  "deviations": [],
  "live_start": "2026-10-02",
  "recorded_from": "2026-10-12",
- "last_session": "2026-12-07",
+ "last_session": "2026-12-08",
  "stats": {
-  "days": 46,
-  "active_days": 28,
-  "total_return": 0.03734748358309248,
+  "days": 47,
+  "active_days": 29,
+  "total_return": 0.059141726420918195,
   "cagr": null,
-  "sharpe": 0.9748022157123565,
+  "sharpe": 1.4223399260671745,
   "max_drawdown": -0.08745980408295784,
-  "hit_rate": 0.7142857142857143,
+  "hit_rate": 0.7241379310344828,
   "best_day": 0.023598982516243594,
   "worst_day": -0.06518663312330142,
   "first": "2026-10-02",
-  "last": "2026-12-07"
+  "last": "2026-12-08"
  },
  "stats_live": {
-  "days": 40,
-  "active_days": 25,
-  "total_return": 0.05960912651308492,
+  "days": 41,
+  "active_days": 26,
+  "total_return": 0.0818710772883795,
   "cagr": null,
-  "sharpe": 1.5996117064896824,
+  "sharpe": 2.069463263238178,
   "max_drawdown": -0.08745980408295784,
-  "hit_rate": 0.76,
+  "hit_rate": 0.7692307692307693,
   "best_day": 0.023598982516243594,
   "worst_day": -0.06518663312330142,
   "first": "2026-10-12",
-  "last": "2026-12-07"
+  "last": "2026-12-08"
  },
  "stats_backtest": {
   "days": 6,
@@ -46,17 +46,17 @@
   "last": "2026-10-09"
  },
  "bm_live": {
-  "days": 40,
-  "active_days": 40,
-  "total_return": -0.12828955078072812,
+  "days": 41,
+  "active_days": 41,
+  "total_return": -0.13049896193400579,
   "cagr": null,
-  "sharpe": -2.9888466033082732,
+  "sharpe": -3.0100972581781007,
   "max_drawdown": -0.13128157404210017,
-  "hit_rate": 0.4,
+  "hit_rate": 0.3902439024390244,
   "best_day": 0.04122973,
   "worst_day": -0.03634449,
   "first": "2026-10-12",
-  "last": "2026-12-07"
+  "last": "2026-12-08"
  },
  "bm_backtest": {
   "days": 6,
@@ -390,10 +390,17 @@
   },
   {
    "date": "2026-12-07",
-   "ret": 0.012308027725450477,
+   "ret": 0.012308016847036862,
    "reconstructed": false,
    "n_trades": 1,
    "bm": -0.02106657
+  },
+  {
+   "date": "2026-12-08",
+   "ret": 0.02100959858141449,
+   "reconstructed": false,
+   "n_trades": 1,
+   "bm": -0.00253457
   }
  ],
  "trades": [
@@ -730,7 +737,19 @@
    "exit_time": "closing auction",
    "exit_price": 41.52,
    "ret": 0.01231,
-   "z": -2.23,
+   "z": -2.24,
+   "fallback_rank": 1
+  },
+  {
+   "date": "2026-12-08",
+   "ticker": "ENJSA",
+   "side": "SHORT",
+   "entry_time": "first 1-min open after 16:00",
+   "entry_price": 104.5,
+   "exit_time": "closing auction",
+   "exit_price": 102.2,
+   "ret": 0.02101,
+   "z": -2.19,
    "fallback_rank": 1
   }
  ],

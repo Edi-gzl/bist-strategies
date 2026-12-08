@@ -8,32 +8,32 @@
  ],
  "live_start": "2026-10-02",
  "recorded_from": "2026-10-12",
- "last_session": "2026-12-07",
+ "last_session": "2026-12-08",
  "stats": {
-  "days": 97,
-  "active_days": 96,
-  "total_return": 0.2112254681689596,
+  "days": 98,
+  "active_days": 97,
+  "total_return": 0.2145291618585412,
   "cagr": null,
-  "sharpe": 2.953090748979049,
+  "sharpe": 2.9786375783278407,
   "max_drawdown": -0.06219827627501995,
-  "hit_rate": 0.6458333333333334,
+  "hit_rate": 0.6494845360824743,
   "best_day": 0.026707401254871,
   "worst_day": -0.035592108016108,
   "first": "2026-07-22",
-  "last": "2026-12-07"
+  "last": "2026-12-08"
  },
  "stats_live": {
-  "days": 40,
-  "active_days": 39,
-  "total_return": 0.10048703016815352,
+  "days": 41,
+  "active_days": 40,
+  "total_return": 0.10348867779906823,
   "cagr": null,
-  "sharpe": 3.948442116003718,
+  "sharpe": 4.01003167504247,
   "max_drawdown": -0.02877072374566736,
-  "hit_rate": 0.6666666666666666,
+  "hit_rate": 0.675,
   "best_day": 0.026707401254871,
   "worst_day": -0.0168062324173021,
   "first": "2026-10-12",
-  "last": "2026-12-07"
+  "last": "2026-12-08"
  },
  "stats_backtest": {
   "days": 57,
@@ -49,17 +49,17 @@
   "last": "2026-10-09"
  },
  "bm_live": {
-  "days": 40,
-  "active_days": 40,
-  "total_return": -0.12828955078072812,
+  "days": 41,
+  "active_days": 41,
+  "total_return": -0.13049896193400579,
   "cagr": null,
-  "sharpe": -2.9888466033082732,
+  "sharpe": -3.0100972581781007,
   "max_drawdown": -0.13128157404210017,
-  "hit_rate": 0.4,
+  "hit_rate": 0.3902439024390244,
   "best_day": 0.04122973,
   "worst_day": -0.03634449,
   "first": "2026-10-12",
-  "last": "2026-12-07"
+  "last": "2026-12-08"
  },
  "bm_backtest": {
   "days": 57,
@@ -754,6 +754,13 @@
    "reconstructed": false,
    "n_trades": 6,
    "bm": -0.02106657
+  },
+  {
+   "date": "2026-12-08",
+   "ret": 0.0027275629322557,
+   "reconstructed": false,
+   "n_trades": 3,
+   "bm": -0.00253457
   }
  ],
  "trades": [
@@ -6571,10 +6578,10 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 647.5,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
-   "note": "pending"
+   "exit_time": "opening auction 2026-12-08",
+   "exit_price": 651.5,
+   "ret": 0.02437,
+   "note": ""
   },
   {
    "date": "2026-12-07",
@@ -6582,10 +6589,10 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 3.53,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
-   "note": "pending"
+   "exit_time": "opening auction 2026-12-08",
+   "exit_price": 3.58,
+   "ret": 0.01416,
+   "note": ""
   },
   {
    "date": "2026-12-07",
@@ -6593,10 +6600,10 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 185.0,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
-   "note": "pending"
+   "exit_time": "opening auction 2026-12-08",
+   "exit_price": 185.7,
+   "ret": 0.00378,
+   "note": ""
   },
   {
    "date": "2026-12-07",
@@ -6630,6 +6637,39 @@
    "exit_price": 247.4,
    "ret": 0.0004,
    "note": ""
+  },
+  {
+   "date": "2026-12-08",
+   "ticker": "ASTOR",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 157.0,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "note": "pending"
+  },
+  {
+   "date": "2026-12-08",
+   "ticker": "HEKTS",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 1.41,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "note": "pending"
+  },
+  {
+   "date": "2026-12-08",
+   "ticker": "TKFEN",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 184.6,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "note": "pending"
   }
  ],
  "holdings": null

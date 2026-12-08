@@ -8,32 +8,32 @@
  ],
  "live_start": "2026-10-02",
  "recorded_from": "2026-10-12",
- "last_session": "2026-12-07",
+ "last_session": "2026-12-08",
  "stats": {
-  "days": 97,
-  "active_days": 96,
-  "total_return": -0.02521931133644073,
+  "days": 98,
+  "active_days": 97,
+  "total_return": -0.022940093890213786,
   "cagr": null,
-  "sharpe": -0.1747233320513149,
+  "sharpe": -0.1475081839525568,
   "max_drawdown": -0.1361998812712314,
-  "hit_rate": 0.5,
+  "hit_rate": 0.5051546391752577,
   "best_day": 0.04430282798936428,
   "worst_day": -0.046071339409629854,
   "first": "2026-07-23",
-  "last": "2026-12-07"
+  "last": "2026-12-08"
  },
  "stats_live": {
-  "days": 40,
-  "active_days": 39,
-  "total_return": -0.010392731761270091,
+  "days": 41,
+  "active_days": 40,
+  "total_return": -0.008078847031182668,
   "cagr": null,
-  "sharpe": -0.17144572214146572,
+  "sharpe": -0.10638830517291446,
   "max_drawdown": -0.11108477215417667,
-  "hit_rate": 0.5641025641025641,
+  "hit_rate": 0.575,
   "best_day": 0.024612551600594317,
   "worst_day": -0.03319357570346615,
   "first": "2026-10-12",
-  "last": "2026-12-07"
+  "last": "2026-12-08"
  },
  "stats_backtest": {
   "days": 57,
@@ -49,17 +49,17 @@
   "last": "2026-10-09"
  },
  "bm_live": {
-  "days": 40,
-  "active_days": 40,
-  "total_return": -0.12828955078072812,
+  "days": 41,
+  "active_days": 41,
+  "total_return": -0.13049896193400579,
   "cagr": null,
-  "sharpe": -2.9888466033082732,
+  "sharpe": -3.0100972581781007,
   "max_drawdown": -0.13128157404210017,
-  "hit_rate": 0.4,
+  "hit_rate": 0.3902439024390244,
   "best_day": 0.04122973,
   "worst_day": -0.03634449,
   "first": "2026-10-12",
-  "last": "2026-12-07"
+  "last": "2026-12-08"
  },
  "bm_backtest": {
   "days": 57,
@@ -750,10 +750,17 @@
   },
   {
    "date": "2026-12-07",
-   "ret": 0.015257007070194156,
+   "ret": 0.015257004703822685,
    "reconstructed": false,
    "n_trades": 6,
    "bm": -0.02106657
+  },
+  {
+   "date": "2026-12-08",
+   "ret": 0.0023381871943860552,
+   "reconstructed": false,
+   "n_trades": 6,
+   "bm": -0.00253457
   }
  ],
  "trades": [
@@ -7066,10 +7073,10 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 333.75,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
-   "residual": 0.02335
+   "exit_time": "opening auction 2026-12-08",
+   "exit_price": 334.5,
+   "ret": 0.00225,
+   "residual": 0.02242
   },
   {
    "date": "2026-12-07",
@@ -7077,10 +7084,10 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 30.06,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
-   "residual": 0.02439
+   "exit_time": "opening auction 2026-12-08",
+   "exit_price": 30.18,
+   "ret": 0.00399,
+   "residual": 0.02384
   },
   {
    "date": "2026-12-07",
@@ -7088,10 +7095,10 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 247.4,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
-   "residual": 0.02699
+   "exit_time": "opening auction 2026-12-08",
+   "exit_price": 247.8,
+   "ret": 0.00162,
+   "residual": 0.02647
   },
   {
    "date": "2026-12-07",
@@ -7102,7 +7109,7 @@
    "exit_time": "closing auction",
    "exit_price": 3.53,
    "ret": 0.05108,
-   "residual": -0.02571
+   "residual": -0.0257
   },
   {
    "date": "2026-12-07",
@@ -7113,7 +7120,7 @@
    "exit_time": "closing auction",
    "exit_price": 8.68,
    "ret": 0.03341,
-   "residual": -0.02505
+   "residual": -0.02504
   },
   {
    "date": "2026-12-07",
@@ -7125,6 +7132,72 @@
    "exit_price": 30.9,
    "ret": 0.02029,
    "residual": -0.0258
+  },
+  {
+   "date": "2026-12-08",
+   "ticker": "BIMAS",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 372.25,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "residual": 0.02254
+  },
+  {
+   "date": "2026-12-08",
+   "ticker": "CIMSA",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 38.64,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "residual": 0.02186
+  },
+  {
+   "date": "2026-12-08",
+   "ticker": "TOASO",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 252.0,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "residual": 0.02276
+  },
+  {
+   "date": "2026-12-08",
+   "ticker": "KONTR",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 1.73,
+   "exit_time": "closing auction",
+   "exit_price": 1.73,
+   "ret": -0.0,
+   "residual": -0.03618
+  },
+  {
+   "date": "2026-12-08",
+   "ticker": "TCELL",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 81.25,
+   "exit_time": "closing auction",
+   "exit_price": 81.55,
+   "ret": -0.00369,
+   "residual": -0.02532
+  },
+  {
+   "date": "2026-12-08",
+   "ticker": "TTKOM",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 41.6,
+   "exit_time": "closing auction",
+   "exit_price": 40.94,
+   "ret": 0.01587,
+   "residual": -0.03311
   }
  ],
  "holdings": null

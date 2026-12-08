@@ -7,32 +7,32 @@
  ],
  "live_start": "2026-10-02",
  "recorded_from": "2026-10-12",
- "last_session": "2026-12-07",
+ "last_session": "2026-12-08",
  "stats": {
-  "days": 4750,
-  "active_days": 4576,
-  "total_return": 25.230631632165984,
-  "cagr": 0.18924555764827944,
-  "sharpe": 0.738934521552824,
+  "days": 4751,
+  "active_days": 4577,
+  "total_return": 24.672154583755145,
+  "cagr": 0.1878454711509503,
+  "sharpe": 0.7348917519312348,
   "max_drawdown": -0.505397996492563,
-  "hit_rate": 0.5183566433566433,
+  "hit_rate": 0.5182433908673804,
   "best_day": 0.09937886037252985,
   "worst_day": -0.16513754172159267,
   "first": "2008-05-16",
-  "last": "2026-12-07"
+  "last": "2026-12-08"
  },
  "stats_live": {
-  "days": 40,
-  "active_days": 37,
-  "total_return": -0.13192242490466655,
+  "days": 41,
+  "active_days": 38,
+  "total_return": -0.15040468673996232,
   "cagr": null,
-  "sharpe": -2.6652055697811017,
+  "sharpe": -3.0225764161525963,
   "max_drawdown": -0.17342892046533365,
-  "hit_rate": 0.35135135135135137,
+  "hit_rate": 0.34210526315789475,
   "best_day": 0.044346970132147945,
   "worst_day": -0.05530361103630535,
   "first": "2026-10-12",
-  "last": "2026-12-07"
+  "last": "2026-12-08"
  },
  "stats_backtest": {
   "days": 4710,
@@ -48,17 +48,17 @@
   "last": "2026-10-09"
  },
  "bm_live": {
-  "days": 40,
-  "active_days": 40,
-  "total_return": -0.12828955078072812,
+  "days": 41,
+  "active_days": 41,
+  "total_return": -0.13049896193400579,
   "cagr": null,
-  "sharpe": -2.9888466033082732,
+  "sharpe": -3.0100972581781007,
   "max_drawdown": -0.13128157404210017,
-  "hit_rate": 0.4,
+  "hit_rate": 0.3902439024390244,
   "best_day": 0.04122973,
   "worst_day": -0.03634449,
   "first": "2026-10-12",
-  "last": "2026-12-07"
+  "last": "2026-12-08"
  },
  "bm_backtest": {
   "days": 4710,
@@ -33320,10 +33320,17 @@
   },
   {
    "date": "2026-12-07",
-   "ret": -0.017712647246922637,
+   "ret": -0.01771263266265592,
    "reconstructed": false,
    "n_trades": 0,
    "bm": -0.02106657
+  },
+  {
+   "date": "2026-12-08",
+   "ret": -0.021291040086389264,
+   "reconstructed": false,
+   "n_trades": 4,
+   "bm": -0.00253457
   }
  ],
  "trades": [
@@ -37723,6 +37730,50 @@
    "weight": 0.3333,
    "entry_time": "closing auction",
    "entry_price": 139.5,
+   "exit_time": null,
+   "exit_price": null,
+   "ret": null
+  },
+  {
+   "date": "2026-12-08",
+   "ticker": "PGSUS",
+   "side": "BUY",
+   "weight": 0.3333,
+   "entry_time": "closing auction",
+   "entry_price": 146.0,
+   "exit_time": null,
+   "exit_price": null,
+   "ret": null
+  },
+  {
+   "date": "2026-12-08",
+   "ticker": "THYAO",
+   "side": "BUY",
+   "weight": 0.3333,
+   "entry_time": "closing auction",
+   "entry_price": 309.75,
+   "exit_time": null,
+   "exit_price": null,
+   "ret": null
+  },
+  {
+   "date": "2026-12-08",
+   "ticker": "ENJSA",
+   "side": "SELL",
+   "weight": 0.0,
+   "entry_time": "closing auction",
+   "entry_price": 102.2,
+   "exit_time": null,
+   "exit_price": null,
+   "ret": null
+  },
+  {
+   "date": "2026-12-08",
+   "ticker": "GARAN",
+   "side": "SELL",
+   "weight": 0.0,
+   "entry_time": "closing auction",
+   "entry_price": 136.9,
    "exit_time": null,
    "exit_price": null,
    "ret": null

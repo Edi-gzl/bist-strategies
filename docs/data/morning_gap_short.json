@@ -7,32 +7,32 @@
  ],
  "live_start": "2026-10-02",
  "recorded_from": "2026-10-12",
- "last_session": "2026-12-07",
+ "last_session": "2026-12-08",
  "stats": {
-  "days": 46,
+  "days": 47,
   "active_days": 29,
   "total_return": 0.007106018771004807,
   "cagr": null,
-  "sharpe": 0.28591132585257983,
+  "sharpe": 0.2829192252695253,
   "max_drawdown": -0.14780288279882137,
   "hit_rate": 0.6206896551724138,
   "best_day": 0.0578934565450715,
   "worst_day": -0.0655520662243344,
   "first": "2026-10-02",
-  "last": "2026-12-07"
+  "last": "2026-12-08"
  },
  "stats_live": {
-  "days": 40,
+  "days": 41,
   "active_days": 24,
   "total_return": 0.029977119922008688,
   "cagr": null,
-  "sharpe": 0.6786242283428943,
+  "sharpe": 0.6704914754916759,
   "max_drawdown": -0.14780288279882114,
   "hit_rate": 0.625,
   "best_day": 0.0578934565450715,
   "worst_day": -0.0655520662243344,
   "first": "2026-10-12",
-  "last": "2026-12-07"
+  "last": "2026-12-08"
  },
  "stats_backtest": {
   "days": 6,
@@ -48,17 +48,17 @@
   "last": "2026-10-09"
  },
  "bm_live": {
-  "days": 40,
-  "active_days": 40,
-  "total_return": -0.12828955078072812,
+  "days": 41,
+  "active_days": 41,
+  "total_return": -0.13049896193400579,
   "cagr": null,
-  "sharpe": -2.9888466033082732,
+  "sharpe": -3.0100972581781007,
   "max_drawdown": -0.13128157404210017,
-  "hit_rate": 0.4,
+  "hit_rate": 0.3902439024390244,
   "best_day": 0.04122973,
   "worst_day": -0.03634449,
   "first": "2026-10-12",
-  "last": "2026-12-07"
+  "last": "2026-12-08"
  },
  "bm_backtest": {
   "days": 6,
@@ -396,6 +396,13 @@
    "reconstructed": false,
    "n_trades": 0,
    "bm": -0.02106657
+  },
+  {
+   "date": "2026-12-08",
+   "ret": 0.0,
+   "reconstructed": false,
+   "n_trades": 0,
+   "bm": -0.00253457
   }
  ],
  "trades": [
