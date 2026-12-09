@@ -12,9 +12,9 @@
  "stats": {
   "days": 98,
   "active_days": 97,
-  "total_return": -0.022940093890213786,
+  "total_return": -0.022940091360101,
   "cagr": null,
-  "sharpe": -0.1475081839525568,
+  "sharpe": -0.14750815470599393,
   "max_drawdown": -0.1361998812712314,
   "hit_rate": 0.5051546391752577,
   "best_day": 0.04430282798936428,
@@ -25,9 +25,9 @@
  "stats_live": {
   "days": 41,
   "active_days": 40,
-  "total_return": -0.008078847031182668,
+  "total_return": -0.008078844462586443,
   "cagr": null,
-  "sharpe": -0.10638830517291446,
+  "sharpe": -0.1063882352183093,
   "max_drawdown": -0.11108477215417667,
   "hit_rate": 0.575,
   "best_day": 0.024612551600594317,
@@ -757,7 +757,7 @@
   },
   {
    "date": "2026-12-08",
-   "ret": 0.0023381871943860552,
+   "ret": 0.002338189789957406,
    "reconstructed": false,
    "n_trades": 6,
    "bm": -0.00253457
@@ -7174,7 +7174,7 @@
    "entry_price": 1.73,
    "exit_time": "closing auction",
    "exit_price": 1.73,
-   "ret": -0.0,
+   "ret": 0.0,
    "residual": -0.03618
   },
   {
