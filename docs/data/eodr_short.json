@@ -5,32 +5,32 @@
  "deviations": [],
  "live_start": "2026-10-02",
  "recorded_from": "2026-10-12",
- "last_session": "2026-12-10",
+ "last_session": "2026-12-11",
  "stats": {
-  "days": 49,
-  "active_days": 30,
-  "total_return": 0.04613475629945163,
+  "days": 50,
+  "active_days": 31,
+  "total_return": 0.049559282894859225,
   "cagr": null,
-  "sharpe": 1.1107475045452226,
+  "sharpe": 1.1709464384113775,
   "max_drawdown": -0.08745980408295784,
-  "hit_rate": 0.7,
+  "hit_rate": 0.7096774193548387,
   "best_day": 0.023598982516243594,
   "worst_day": -0.06518663312330142,
   "first": "2026-10-02",
-  "last": "2026-12-10"
+  "last": "2026-12-11"
  },
  "stats_live": {
-  "days": 43,
-  "active_days": 27,
-  "total_return": 0.06858497550753384,
+  "days": 44,
+  "active_days": 28,
+  "total_return": 0.07208299299146037,
   "cagr": null,
-  "sharpe": 1.7080290775211835,
+  "sharpe": 1.7660598272656283,
   "max_drawdown": -0.08745980408295784,
-  "hit_rate": 0.7407407407407407,
+  "hit_rate": 0.75,
   "best_day": 0.023598982516243594,
   "worst_day": -0.06518663312330142,
   "first": "2026-10-12",
-  "last": "2026-12-10"
+  "last": "2026-12-11"
  },
  "stats_backtest": {
   "days": 6,
@@ -46,17 +46,17 @@
   "last": "2026-10-09"
  },
  "bm_live": {
-  "days": 43,
-  "active_days": 43,
-  "total_return": -0.11629708210948297,
+  "days": 44,
+  "active_days": 44,
+  "total_return": -0.1214780555764915,
   "cagr": null,
-  "sharpe": -2.5490596853327148,
+  "sharpe": -2.645454316563635,
   "max_drawdown": -0.13128157404210017,
-  "hit_rate": 0.4186046511627907,
+  "hit_rate": 0.4090909090909091,
   "best_day": 0.04122973,
   "worst_day": -0.03634449,
   "first": "2026-10-12",
-  "last": "2026-12-10"
+  "last": "2026-12-11"
  },
  "bm_backtest": {
   "days": 6,
@@ -415,6 +415,13 @@
    "reconstructed": false,
    "n_trades": 0,
    "bm": 0.00252491
+  },
+  {
+   "date": "2026-12-11",
+   "ret": 0.0032735042735042583,
+   "reconstructed": false,
+   "n_trades": 1,
+   "bm": -0.0058628
   }
  ],
  "trades": [
@@ -776,6 +783,18 @@
    "exit_price": 76.2,
    "ret": -0.01228,
    "z": -2.54,
+   "fallback_rank": 1
+  },
+  {
+   "date": "2026-12-11",
+   "ticker": "ULKER",
+   "side": "SHORT",
+   "entry_time": "first 1-min open after 16:00",
+   "entry_price": 58.5,
+   "exit_time": "closing auction",
+   "exit_price": 58.25,
+   "ret": 0.00327,
+   "z": -2.09,
    "fallback_rank": 1
   }
  ],

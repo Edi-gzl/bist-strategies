@@ -7,32 +7,32 @@
  ],
  "live_start": "2026-10-02",
  "recorded_from": "2026-10-12",
- "last_session": "2026-12-10",
+ "last_session": "2026-12-11",
  "stats": {
-  "days": 4753,
-  "active_days": 4579,
-  "total_return": 24.97856452457995,
-  "cagr": 0.1885068438365154,
-  "sharpe": 0.7368568414652259,
+  "days": 4754,
+  "active_days": 4580,
+  "total_return": 26.34898059113169,
+  "cagr": 0.1917066599379742,
+  "sharpe": 0.7457026821900095,
   "max_drawdown": -0.505397996492563,
-  "hit_rate": 0.5182354225813497,
+  "hit_rate": 0.5183406113537118,
   "best_day": 0.09937886037252985,
   "worst_day": -0.16513754172159267,
   "first": "2008-05-16",
-  "last": "2026-12-10"
+  "last": "2026-12-11"
  },
  "stats_live": {
-  "days": 43,
-  "active_days": 40,
-  "total_return": -0.14026434387112607,
+  "days": 44,
+  "active_days": 41,
+  "total_return": -0.09491173961034638,
   "cagr": null,
-  "sharpe": -2.695880956895158,
+  "sharpe": -1.5403627959006845,
   "max_drawdown": -0.17342892046533365,
-  "hit_rate": 0.35,
-  "best_day": 0.044346970132147945,
+  "hit_rate": 0.36585365853658536,
+  "best_day": 0.052751815454756525,
   "worst_day": -0.05530361103630535,
   "first": "2026-10-12",
-  "last": "2026-12-10"
+  "last": "2026-12-11"
  },
  "stats_backtest": {
   "days": 4710,
@@ -48,17 +48,17 @@
   "last": "2026-10-09"
  },
  "bm_live": {
-  "days": 43,
-  "active_days": 43,
-  "total_return": -0.11629708210948297,
+  "days": 44,
+  "active_days": 44,
+  "total_return": -0.1214780555764915,
   "cagr": null,
-  "sharpe": -2.5490596853327148,
+  "sharpe": -2.645454316563635,
   "max_drawdown": -0.13128157404210017,
-  "hit_rate": 0.4186046511627907,
+  "hit_rate": 0.4090909090909091,
   "best_day": 0.04122973,
   "worst_day": -0.03634449,
   "first": "2026-10-12",
-  "last": "2026-12-10"
+  "last": "2026-12-11"
  },
  "bm_backtest": {
   "days": 4710,
@@ -33341,10 +33341,17 @@
   },
   {
    "date": "2026-12-10",
-   "ret": 0.014818657378984948,
+   "ret": 0.014818643463080297,
    "reconstructed": false,
    "n_trades": 0,
    "bm": 0.00252491
+  },
+  {
+   "date": "2026-12-11",
+   "ret": 0.052751815454756525,
+   "reconstructed": false,
+   "n_trades": 2,
+   "bm": -0.0058628
   }
  ],
  "trades": [
@@ -37788,6 +37795,28 @@
    "weight": 0.0,
    "entry_time": "closing auction",
    "entry_price": 136.9,
+   "exit_time": null,
+   "exit_price": null,
+   "ret": null
+  },
+  {
+   "date": "2026-12-11",
+   "ticker": "GARAN",
+   "side": "BUY",
+   "weight": 0.3333,
+   "entry_time": "closing auction",
+   "entry_price": 138.8,
+   "exit_time": null,
+   "exit_price": null,
+   "ret": null
+  },
+  {
+   "date": "2026-12-11",
+   "ticker": "PGSUS",
+   "side": "SELL",
+   "weight": 0.0,
+   "entry_time": "closing auction",
+   "entry_price": 158.9,
    "exit_time": null,
    "exit_price": null,
    "ret": null
