@@ -11,12 +11,12 @@
  "last_session": "2026-12-10",
  "stats": {
   "days": 100,
-  "active_days": 98,
-  "total_return": 0.10421401660599527,
+  "active_days": 99,
+  "total_return": 0.09734697977741025,
   "cagr": null,
-  "sharpe": 1.553624677455411,
+  "sharpe": 1.4582334649811544,
   "max_drawdown": -0.060629549728883236,
-  "hit_rate": 0.6224489795918368,
+  "hit_rate": 0.6161616161616161,
   "best_day": 0.0241494701050248,
   "worst_day": -0.0358389639118445,
   "first": "2026-07-22",
@@ -24,12 +24,12 @@
  },
  "stats_live": {
   "days": 43,
-  "active_days": 41,
-  "total_return": 0.04121529695724191,
+  "active_days": 42,
+  "total_return": 0.03474004516441598,
   "cagr": null,
-  "sharpe": 1.782587704168533,
+  "sharpe": 1.5068404691551613,
   "max_drawdown": -0.037764870241436266,
-  "hit_rate": 0.6341463414634146,
+  "hit_rate": 0.6190476190476191,
   "best_day": 0.0184623481688868,
   "worst_day": -0.0171576051675604,
   "first": "2026-10-12",
@@ -51,9 +51,9 @@
  "bm_live": {
   "days": 43,
   "active_days": 43,
-  "total_return": -0.11630035239014413,
+  "total_return": -0.11629708210948297,
   "cagr": null,
-  "sharpe": -2.5491443413102486,
+  "sharpe": -2.5490596853327148,
   "max_drawdown": -0.13128157404210017,
   "hit_rate": 0.4186046511627907,
   "best_day": 0.04122973,
@@ -771,10 +771,10 @@
   },
   {
    "date": "2026-12-10",
-   "ret": 0.0,
+   "ret": -0.0062189364790822,
    "reconstructed": false,
-   "n_trades": 0,
-   "bm": 0.0025212
+   "n_trades": 6,
+   "bm": 0.00252491
   }
  ],
  "trades": [
@@ -6287,6 +6287,72 @@
    "exit_time": "closing auction",
    "exit_price": 255.25,
    "ret": -0.01896,
+   "note": ""
+  },
+  {
+   "date": "2026-12-10",
+   "ticker": "AKBNK",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 56.25,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "note": "pending (S10c sizing set at execution)"
+  },
+  {
+   "date": "2026-12-10",
+   "ticker": "DOHOL",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 14.45,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "note": "pending (S10c sizing set at execution)"
+  },
+  {
+   "date": "2026-12-10",
+   "ticker": "HEKTS",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 1.44,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "note": "pending (S10c sizing set at execution)"
+  },
+  {
+   "date": "2026-12-10",
+   "ticker": "CIMSA",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 39.56,
+   "exit_time": "closing auction",
+   "exit_price": 40.1,
+   "ret": -0.01365,
+   "note": ""
+  },
+  {
+   "date": "2026-12-10",
+   "ticker": "HEKTS",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 1.43,
+   "exit_time": "closing auction",
+   "exit_price": 1.44,
+   "ret": -0.00699,
+   "note": ""
+  },
+  {
+   "date": "2026-12-10",
+   "ticker": "VESTL",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 11.7,
+   "exit_time": "closing auction",
+   "exit_price": 11.88,
+   "ret": -0.01538,
    "note": ""
   }
  ],

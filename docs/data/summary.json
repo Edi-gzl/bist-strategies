@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T20:25:51+00:00",
+ "generated_at": "2026-12-11T08:10:27+00:00",
  "live_start": "2026-10-02",
  "recorded_from": "2026-10-12",
  "last_session": "2026-12-10",
@@ -11,9 +11,9 @@
    "stats": {
     "days": 1738,
     "active_days": 1738,
-    "total_return": 34.413959888259846,
-    "cagr": 0.6773410961359543,
-    "sharpe": 2.5531963876302153,
+    "total_return": 34.41395984922848,
+    "cagr": 0.6773410958679071,
+    "sharpe": 2.553196386854784,
     "max_drawdown": -0.33078005479544204,
     "hit_rate": 0.6300345224395857,
     "best_day": 0.13045770691641703,
@@ -24,9 +24,9 @@
    "stats_live": {
     "days": 43,
     "active_days": 43,
-    "total_return": -0.11718900892401107,
+    "total_return": -0.11718900989699799,
     "cagr": null,
-    "sharpe": -3.7432499621399584,
+    "sharpe": -3.7432499979936957,
     "max_drawdown": -0.12106629036632044,
     "hit_rate": 0.3488372093023256,
     "best_day": 0.030097196646314828,
@@ -50,9 +50,9 @@
    "bm_live": {
     "days": 43,
     "active_days": 43,
-    "total_return": -0.11630035239014413,
+    "total_return": -0.11629708210948297,
     "cagr": null,
-    "sharpe": -2.5491443413102486,
+    "sharpe": -2.5490596853327148,
     "max_drawdown": -0.13128157404210017,
     "hit_rate": 0.4186046511627907,
     "best_day": 0.04122973,
@@ -75,7 +75,7 @@
    },
    "today": {
     "date": "2026-12-10",
-    "ret": -6.831045572452954e-05,
+    "ret": -6.831155779551956e-05,
     "trades": []
    }
   },
@@ -85,9 +85,9 @@
    "stats": {
     "days": 4753,
     "active_days": 4579,
-    "total_return": 24.97856416834367,
-    "cagr": 0.1885068429724286,
-    "sharpe": 0.7368568390359286,
+    "total_return": 24.97856452457995,
+    "cagr": 0.1885068438365154,
+    "sharpe": 0.7368568414652259,
     "max_drawdown": -0.505397996492563,
     "hit_rate": 0.5182354225813497,
     "best_day": 0.09937886037252985,
@@ -98,9 +98,9 @@
    "stats_live": {
     "days": 43,
     "active_days": 40,
-    "total_return": -0.14026435566042394,
+    "total_return": -0.14026434387112607,
     "cagr": null,
-    "sharpe": -2.6958812619133363,
+    "sharpe": -2.695880956895158,
     "max_drawdown": -0.17342892046533365,
     "hit_rate": 0.35,
     "best_day": 0.044346970132147945,
@@ -124,9 +124,9 @@
    "bm_live": {
     "days": 43,
     "active_days": 43,
-    "total_return": -0.11630035239014413,
+    "total_return": -0.11629708210948297,
     "cagr": null,
-    "sharpe": -2.5491443413102486,
+    "sharpe": -2.5490596853327148,
     "max_drawdown": -0.13128157404210017,
     "hit_rate": 0.4186046511627907,
     "best_day": 0.04122973,
@@ -149,7 +149,7 @@
    },
    "today": {
     "date": "2026-12-10",
-    "ret": 0.014818643463080297,
+    "ret": 0.014818657378984948,
     "trades": []
    }
   },
@@ -159,9 +159,9 @@
    "stats": {
     "days": 100,
     "active_days": 99,
-    "total_return": -0.04179692486333264,
+    "total_return": -0.04179692508011157,
     "cagr": null,
-    "sharpe": -0.36041967575283707,
+    "sharpe": -0.3604196781942725,
     "max_drawdown": -0.1361998812712314,
     "hit_rate": 0.494949494949495,
     "best_day": 0.04430282798936428,
@@ -172,9 +172,9 @@
    "stats_live": {
     "days": 43,
     "active_days": 42,
-    "total_return": -0.027222493601091635,
+    "total_return": -0.027222493821167815,
     "cagr": null,
-    "sharpe": -0.6075455601528197,
+    "sharpe": -0.6075455658175095,
     "max_drawdown": -0.11108477215417667,
     "hit_rate": 0.5476190476190477,
     "best_day": 0.024612551600594317,
@@ -198,9 +198,9 @@
    "bm_live": {
     "days": 43,
     "active_days": 43,
-    "total_return": -0.11630035239014413,
+    "total_return": -0.11629708210948297,
     "cagr": null,
-    "sharpe": -2.5491443413102486,
+    "sharpe": -2.5490596853327148,
     "max_drawdown": -0.13128157404210017,
     "hit_rate": 0.4186046511627907,
     "best_day": 0.04122973,
@@ -223,7 +223,7 @@
    },
    "today": {
     "date": "2026-12-10",
-    "ret": -0.010544970188307579,
+    "ret": -0.01054497041215689,
     "trades": [
      {
       "date": "2026-12-10",
@@ -231,10 +231,10 @@
       "side": "LONG",
       "entry_time": "closing auction",
       "entry_price": 15.53,
-      "exit_time": "next opening auction",
-      "exit_price": null,
-      "ret": null,
-      "residual": 0.04211
+      "exit_time": "opening auction 2026-12-11",
+      "exit_price": 15.27,
+      "ret": -0.01674,
+      "residual": 0.04212
      },
      {
       "date": "2026-12-10",
@@ -242,10 +242,10 @@
       "side": "LONG",
       "entry_time": "closing auction",
       "entry_price": 36.58,
-      "exit_time": "next opening auction",
-      "exit_price": null,
-      "ret": null,
-      "residual": 0.02811
+      "exit_time": "opening auction 2026-12-11",
+      "exit_price": 36.02,
+      "ret": -0.01531,
+      "residual": 0.02814
      },
      {
       "date": "2026-12-10",
@@ -253,10 +253,10 @@
       "side": "LONG",
       "entry_time": "closing auction",
       "entry_price": 276.0,
-      "exit_time": "next opening auction",
-      "exit_price": null,
-      "ret": null,
-      "residual": 0.08292
+      "exit_time": "opening auction 2026-12-11",
+      "exit_price": 271.5,
+      "ret": -0.0163,
+      "residual": 0.08294
      },
      {
       "date": "2026-12-10",
@@ -339,9 +339,9 @@
    "bm_live": {
     "days": 43,
     "active_days": 43,
-    "total_return": -0.11630035239014413,
+    "total_return": -0.11629708210948297,
     "cagr": null,
-    "sharpe": -2.5491443413102486,
+    "sharpe": -2.5490596853327148,
     "max_drawdown": -0.13128157404210017,
     "hit_rate": 0.4186046511627907,
     "best_day": 0.04122973,
@@ -413,9 +413,9 @@
    "bm_live": {
     "days": 43,
     "active_days": 43,
-    "total_return": -0.11630035239014413,
+    "total_return": -0.11629708210948297,
     "cagr": null,
-    "sharpe": -2.5491443413102486,
+    "sharpe": -2.5490596853327148,
     "max_drawdown": -0.13128157404210017,
     "hit_rate": 0.4186046511627907,
     "best_day": 0.04122973,
@@ -459,12 +459,12 @@
    "name": "ENS5v2 \u2014 17:45-18:00 reversal, basic (top3 + gap skip)",
    "stats": {
     "days": 100,
-    "active_days": 98,
-    "total_return": 0.1921883166363041,
+    "active_days": 99,
+    "total_return": 0.18065779575912577,
     "cagr": null,
-    "sharpe": 2.6360794247151134,
+    "sharpe": 2.4826038496813276,
     "max_drawdown": -0.06219827627501995,
-    "hit_rate": 0.6428571428571429,
+    "hit_rate": 0.6363636363636364,
     "best_day": 0.026707401254871,
     "worst_day": -0.035592108016108,
     "first": "2026-07-22",
@@ -472,12 +472,12 @@
    },
    "stats_live": {
     "days": 43,
-    "active_days": 41,
-    "total_return": 0.08319038399978651,
+    "active_days": 42,
+    "total_return": 0.07271406145713022,
     "cagr": null,
-    "sharpe": 3.0499287736966445,
+    "sharpe": 2.6497282798326425,
     "max_drawdown": -0.02877072374566736,
-    "hit_rate": 0.6585365853658537,
+    "hit_rate": 0.6428571428571429,
     "best_day": 0.026707401254871,
     "worst_day": -0.0171576051675604,
     "first": "2026-10-12",
@@ -499,9 +499,9 @@
    "bm_live": {
     "days": 43,
     "active_days": 43,
-    "total_return": -0.11630035239014413,
+    "total_return": -0.11629708210948297,
     "cagr": null,
-    "sharpe": -2.5491443413102486,
+    "sharpe": -2.5490596853327148,
     "max_drawdown": -0.13128157404210017,
     "hit_rate": 0.4186046511627907,
     "best_day": 0.04122973,
@@ -524,8 +524,75 @@
    },
    "today": {
     "date": "2026-12-10",
-    "ret": 0.0,
-    "trades": []
+    "ret": -0.0096717277935679,
+    "trades": [
+     {
+      "date": "2026-12-10",
+      "ticker": "AKBNK",
+      "side": "LONG",
+      "entry_time": "closing auction",
+      "entry_price": 56.25,
+      "exit_time": "next opening auction",
+      "exit_price": null,
+      "ret": null,
+      "note": "pending"
+     },
+     {
+      "date": "2026-12-10",
+      "ticker": "DOHOL",
+      "side": "LONG",
+      "entry_time": "closing auction",
+      "entry_price": 14.45,
+      "exit_time": "next opening auction",
+      "exit_price": null,
+      "ret": null,
+      "note": "pending"
+     },
+     {
+      "date": "2026-12-10",
+      "ticker": "HEKTS",
+      "side": "LONG",
+      "entry_time": "closing auction",
+      "entry_price": 1.44,
+      "exit_time": "next opening auction",
+      "exit_price": null,
+      "ret": null,
+      "note": "pending"
+     },
+     {
+      "date": "2026-12-10",
+      "ticker": "CIMSA",
+      "side": "SHORT",
+      "entry_time": "opening auction",
+      "entry_price": 39.56,
+      "exit_time": "closing auction",
+      "exit_price": 40.1,
+      "ret": -0.01365,
+      "note": ""
+     },
+     {
+      "date": "2026-12-10",
+      "ticker": "HEKTS",
+      "side": "SHORT",
+      "entry_time": "opening auction",
+      "entry_price": 1.43,
+      "exit_time": "closing auction",
+      "exit_price": 1.44,
+      "ret": -0.00699,
+      "note": ""
+     },
+     {
+      "date": "2026-12-10",
+      "ticker": "VESTL",
+      "side": "SHORT",
+      "entry_time": "opening auction",
+      "entry_price": 11.7,
+      "exit_time": "closing auction",
+      "exit_price": 11.88,
+      "ret": -0.01538,
+      "note": ""
+     }
+    ]
    }
   },
   {
@@ -533,12 +600,12 @@
    "name": "ENS5v2 \u2014 17:45-18:00 reversal, S10c rules",
    "stats": {
     "days": 100,
-    "active_days": 98,
-    "total_return": 0.10421401660599527,
+    "active_days": 99,
+    "total_return": 0.09734697977741025,
     "cagr": null,
-    "sharpe": 1.553624677455411,
+    "sharpe": 1.4582334649811544,
     "max_drawdown": -0.060629549728883236,
-    "hit_rate": 0.6224489795918368,
+    "hit_rate": 0.6161616161616161,
     "best_day": 0.0241494701050248,
     "worst_day": -0.0358389639118445,
     "first": "2026-07-22",
@@ -546,12 +613,12 @@
    },
    "stats_live": {
     "days": 43,
-    "active_days": 41,
-    "total_return": 0.04121529695724191,
+    "active_days": 42,
+    "total_return": 0.03474004516441598,
     "cagr": null,
-    "sharpe": 1.782587704168533,
+    "sharpe": 1.5068404691551613,
     "max_drawdown": -0.037764870241436266,
-    "hit_rate": 0.6341463414634146,
+    "hit_rate": 0.6190476190476191,
     "best_day": 0.0184623481688868,
     "worst_day": -0.0171576051675604,
     "first": "2026-10-12",
@@ -573,9 +640,9 @@
    "bm_live": {
     "days": 43,
     "active_days": 43,
-    "total_return": -0.11630035239014413,
+    "total_return": -0.11629708210948297,
     "cagr": null,
-    "sharpe": -2.5491443413102486,
+    "sharpe": -2.5490596853327148,
     "max_drawdown": -0.13128157404210017,
     "hit_rate": 0.4186046511627907,
     "best_day": 0.04122973,
@@ -598,17 +665,86 @@
    },
    "today": {
     "date": "2026-12-10",
-    "ret": 0.0,
-    "trades": []
+    "ret": -0.0062189364790822,
+    "trades": [
+     {
+      "date": "2026-12-10",
+      "ticker": "AKBNK",
+      "side": "LONG",
+      "entry_time": "closing auction",
+      "entry_price": 56.25,
+      "exit_time": "next opening auction",
+      "exit_price": null,
+      "ret": null,
+      "note": "pending (S10c sizing set at execution)"
+     },
+     {
+      "date": "2026-12-10",
+      "ticker": "DOHOL",
+      "side": "LONG",
+      "entry_time": "closing auction",
+      "entry_price": 14.45,
+      "exit_time": "next opening auction",
+      "exit_price": null,
+      "ret": null,
+      "note": "pending (S10c sizing set at execution)"
+     },
+     {
+      "date": "2026-12-10",
+      "ticker": "HEKTS",
+      "side": "LONG",
+      "entry_time": "closing auction",
+      "entry_price": 1.44,
+      "exit_time": "next opening auction",
+      "exit_price": null,
+      "ret": null,
+      "note": "pending (S10c sizing set at execution)"
+     },
+     {
+      "date": "2026-12-10",
+      "ticker": "CIMSA",
+      "side": "SHORT",
+      "entry_time": "opening auction",
+      "entry_price": 39.56,
+      "exit_time": "closing auction",
+      "exit_price": 40.1,
+      "ret": -0.01365,
+      "note": ""
+     },
+     {
+      "date": "2026-12-10",
+      "ticker": "HEKTS",
+      "side": "SHORT",
+      "entry_time": "opening auction",
+      "entry_price": 1.43,
+      "exit_time": "closing auction",
+      "exit_price": 1.44,
+      "ret": -0.00699,
+      "note": ""
+     },
+     {
+      "date": "2026-12-10",
+      "ticker": "VESTL",
+      "side": "SHORT",
+      "entry_time": "opening auction",
+      "entry_price": 11.7,
+      "exit_time": "closing auction",
+      "exit_price": 11.88,
+      "ret": -0.01538,
+      "note": ""
+     }
+    ]
    }
   }
  ],
  "failures": {},
  "incomplete_sessions": [],
- "repaired_sessions": [],
+ "repaired_sessions": [
+  "2026-12-10"
+ ],
  "benchmark": {
   "id": "xu100",
   "name": "BIST 100 (XU100)",
-  "last": "2026-12-10"
+  "last": "2026-12-11"
  }
 }
