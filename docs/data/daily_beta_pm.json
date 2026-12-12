@@ -12,9 +12,9 @@
  "stats": {
   "days": 101,
   "active_days": 100,
-  "total_return": -0.05496215434573337,
+  "total_return": -0.049903105767908795,
   "cagr": null,
-  "sharpe": -0.5080203562917764,
+  "sharpe": -0.45126316460797855,
   "max_drawdown": -0.1361998812712314,
   "hit_rate": 0.49,
   "best_day": 0.04430282798936428,
@@ -25,9 +25,9 @@
  "stats_live": {
   "days": 44,
   "active_days": 43,
-  "total_return": -0.040587968456442636,
+  "total_return": -0.03545197089185004,
   "cagr": null,
-  "sharpe": -0.9448752031511739,
+  "sharpe": -0.8155212702829474,
   "max_drawdown": -0.11108477215417667,
   "hit_rate": 0.5348837209302325,
   "best_day": 0.024612551600594317,
@@ -51,9 +51,9 @@
  "bm_live": {
   "days": 44,
   "active_days": 44,
-  "total_return": -0.1214780555764915,
+  "total_return": -0.12147399054306929,
   "cagr": null,
-  "sharpe": -2.645454316563635,
+  "sharpe": -2.645358644984025,
   "max_drawdown": -0.13128157404210017,
   "hit_rate": 0.4090909090909091,
   "best_day": 0.04122973,
@@ -778,10 +778,10 @@
   },
   {
    "date": "2026-12-11",
-   "ret": -0.013739498258782994,
+   "ret": -0.008459773418510414,
    "reconstructed": false,
    "n_trades": 6,
-   "bm": -0.0058628
+   "bm": -0.0058582
   }
  ],
  "trades": [
@@ -7394,18 +7394,7 @@
    "exit_time": "closing auction",
    "exit_price": 155.3,
    "ret": 0.00129,
-   "residual": -0.02309
-  },
-  {
-   "date": "2026-12-11",
-   "ticker": "TRMET",
-   "side": "SHORT",
-   "entry_time": "opening auction",
-   "entry_price": 103.3,
-   "exit_time": "closing auction",
-   "exit_price": 104.5,
-   "ret": -0.01162,
-   "residual": -0.02118
+   "residual": -0.02305
   },
   {
    "date": "2026-12-11",
@@ -7416,7 +7405,18 @@
    "exit_time": "closing auction",
    "exit_price": 8.6,
    "ret": -0.01775,
-   "residual": -0.02521
+   "residual": -0.02519
+  },
+  {
+   "date": "2026-12-11",
+   "ticker": "TUPRS",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 324.0,
+   "exit_time": "closing auction",
+   "exit_price": 317.5,
+   "ret": 0.02006,
+   "residual": -0.02957
   }
  ],
  "holdings": null
