@@ -7394,7 +7394,7 @@
    "exit_time": "closing auction",
    "exit_price": 155.3,
    "ret": 0.00129,
-   "residual": -0.02309
+   "residual": -0.02305
   },
   {
    "date": "2026-12-11",
@@ -7405,7 +7405,7 @@
    "exit_time": "closing auction",
    "exit_price": 8.6,
    "ret": -0.01775,
-   "residual": -0.02521
+   "residual": -0.02519
   },
   {
    "date": "2026-12-11",
