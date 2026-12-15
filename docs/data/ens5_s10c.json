@@ -8,32 +8,32 @@
  ],
  "live_start": "2026-10-02",
  "recorded_from": "2026-10-12",
- "last_session": "2026-12-11",
+ "last_session": "2026-12-14",
  "stats": {
-  "days": 101,
-  "active_days": 100,
-  "total_return": 0.07490567362022449,
+  "days": 102,
+  "active_days": 101,
+  "total_return": 0.07989133019282435,
   "cagr": null,
-  "sharpe": 1.1281134535780553,
+  "sharpe": 1.1884436908213463,
   "max_drawdown": -0.060629549728883236,
-  "hit_rate": 0.61,
+  "hit_rate": 0.6138613861386139,
   "best_day": 0.0241494701050248,
   "worst_day": -0.0358389639118445,
   "first": "2026-07-22",
-  "last": "2026-12-11"
+  "last": "2026-12-14"
  },
  "stats_live": {
-  "days": 44,
-  "active_days": 43,
-  "total_return": 0.013579082793748976,
+  "days": 45,
+  "active_days": 44,
+  "total_return": 0.018280292713835244,
   "cagr": null,
-  "sharpe": 0.5986408593355798,
+  "sharpe": 0.7693763722319291,
   "max_drawdown": -0.04324447019146627,
-  "hit_rate": 0.6046511627906976,
+  "hit_rate": 0.6136363636363636,
   "best_day": 0.0184623481688868,
   "worst_day": -0.0204505107051351,
   "first": "2026-10-12",
-  "last": "2026-12-11"
+  "last": "2026-12-14"
  },
  "stats_backtest": {
   "days": 57,
@@ -49,17 +49,17 @@
   "last": "2026-10-09"
  },
  "bm_live": {
-  "days": 44,
-  "active_days": 44,
-  "total_return": -0.12147399054306929,
+  "days": 45,
+  "active_days": 45,
+  "total_return": -0.11231861622597583,
   "cagr": null,
-  "sharpe": -2.645358644984025,
+  "sharpe": -2.378556135532783,
   "max_drawdown": -0.13128157404210017,
-  "hit_rate": 0.4090909090909091,
+  "hit_rate": 0.4222222222222222,
   "best_day": 0.04122973,
   "worst_day": -0.03634449,
   "first": "2026-10-12",
-  "last": "2026-12-11"
+  "last": "2026-12-14"
  },
  "bm_backtest": {
   "days": 57,
@@ -782,6 +782,13 @@
    "reconstructed": false,
    "n_trades": 6,
    "bm": -0.0058582
+  },
+  {
+   "date": "2026-12-14",
+   "ret": 0.0046382270509452,
+   "reconstructed": false,
+   "n_trades": 3,
+   "bm": 0.01042129
   }
  ],
  "trades": [
@@ -6364,25 +6371,25 @@
   },
   {
    "date": "2026-12-11",
+   "ticker": "ALARK",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 100.5,
+   "exit_time": "opening auction 2026-12-14",
+   "exit_price": 101.6,
+   "ret": 0.01095,
+   "note": ""
+  },
+  {
+   "date": "2026-12-11",
    "ticker": "SASA",
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 1.29,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
-   "note": "pending (S10c sizing set at execution)"
-  },
-  {
-   "date": "2026-12-11",
-   "ticker": "TAVHL",
-   "side": "LONG",
-   "entry_time": "closing auction",
-   "entry_price": 291.25,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
-   "note": "pending (S10c sizing set at execution)"
+   "exit_time": "opening auction 2026-12-14",
+   "exit_price": 1.3,
+   "ret": 0.00775,
+   "note": ""
   },
   {
    "date": "2026-12-11",
@@ -6390,10 +6397,10 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 58.25,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
-   "note": "pending (S10c sizing set at execution)"
+   "exit_time": "opening auction 2026-12-14",
+   "exit_price": 58.6,
+   "ret": 0.00601,
+   "note": ""
   },
   {
    "date": "2026-12-11",
@@ -6427,6 +6434,39 @@
    "exit_price": 1.29,
    "ret": 0.00769,
    "note": ""
+  },
+  {
+   "date": "2026-12-14",
+   "ticker": "ARCLK",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 58.85,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "note": "pending (S10c sizing set at execution)"
+  },
+  {
+   "date": "2026-12-14",
+   "ticker": "TSKB",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 8.66,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "note": "pending (S10c sizing set at execution)"
+  },
+  {
+   "date": "2026-12-14",
+   "ticker": "TTKOM",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 41.4,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "note": "pending (S10c sizing set at execution)"
   }
  ],
  "holdings": null

@@ -5,32 +5,32 @@
  "deviations": [],
  "live_start": "2026-10-02",
  "recorded_from": "2026-10-12",
- "last_session": "2026-12-11",
+ "last_session": "2026-12-14",
  "stats": {
-  "days": 50,
-  "active_days": 31,
-  "total_return": 0.049559282894859225,
+  "days": 51,
+  "active_days": 32,
+  "total_return": 0.057516216528553876,
   "cagr": null,
-  "sharpe": 1.1709464384113775,
+  "sharpe": 1.320753564261046,
   "max_drawdown": -0.08745980408295784,
-  "hit_rate": 0.7096774193548387,
+  "hit_rate": 0.71875,
   "best_day": 0.023598982516243594,
   "worst_day": -0.06518663312330142,
   "first": "2026-10-02",
-  "last": "2026-12-11"
+  "last": "2026-12-14"
  },
  "stats_live": {
-  "days": 44,
-  "active_days": 28,
-  "total_return": 0.07208299299146037,
+  "days": 45,
+  "active_days": 29,
+  "total_return": 0.08021068369371132,
   "cagr": null,
-  "sharpe": 1.7660598272656283,
+  "sharpe": 1.9206297424782581,
   "max_drawdown": -0.08745980408295784,
-  "hit_rate": 0.75,
+  "hit_rate": 0.7586206896551724,
   "best_day": 0.023598982516243594,
   "worst_day": -0.06518663312330142,
   "first": "2026-10-12",
-  "last": "2026-12-11"
+  "last": "2026-12-14"
  },
  "stats_backtest": {
   "days": 6,
@@ -46,17 +46,17 @@
   "last": "2026-10-09"
  },
  "bm_live": {
-  "days": 44,
-  "active_days": 44,
-  "total_return": -0.12147399054306929,
+  "days": 45,
+  "active_days": 45,
+  "total_return": -0.11231861622597583,
   "cagr": null,
-  "sharpe": -2.645358644984025,
+  "sharpe": -2.378556135532783,
   "max_drawdown": -0.13128157404210017,
-  "hit_rate": 0.4090909090909091,
+  "hit_rate": 0.4222222222222222,
   "best_day": 0.04122973,
   "worst_day": -0.03634449,
   "first": "2026-10-12",
-  "last": "2026-12-11"
+  "last": "2026-12-14"
  },
  "bm_backtest": {
   "days": 6,
@@ -422,6 +422,13 @@
    "reconstructed": false,
    "n_trades": 1,
    "bm": -0.0058582
+  },
+  {
+   "date": "2026-12-14",
+   "ret": 0.007581214099453227,
+   "reconstructed": false,
+   "n_trades": 1,
+   "bm": 0.01042129
   }
  ],
  "trades": [
@@ -795,6 +802,18 @@
    "exit_price": 58.25,
    "ret": 0.00327,
    "z": -2.04,
+   "fallback_rank": 1
+  },
+  {
+   "date": "2026-12-14",
+   "ticker": "TRALT",
+   "side": "SHORT",
+   "entry_time": "first 1-min open after 16:00",
+   "entry_price": 34.96,
+   "exit_time": "closing auction",
+   "exit_price": 34.66,
+   "ret": 0.00758,
+   "z": -2.16,
    "fallback_rank": 1
   }
  ],
