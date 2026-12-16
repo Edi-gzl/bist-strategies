@@ -8,32 +8,32 @@
  ],
  "live_start": "2026-10-02",
  "recorded_from": "2026-10-12",
- "last_session": "2026-12-15",
+ "last_session": "2026-12-16",
  "stats": {
-  "days": 103,
-  "active_days": 102,
-  "total_return": -0.04696746264722973,
+  "days": 104,
+  "active_days": 103,
+  "total_return": -0.03615092686710197,
   "cagr": null,
-  "sharpe": -0.41286423723823995,
+  "sharpe": -0.28678896897687545,
   "max_drawdown": -0.1361998812712314,
-  "hit_rate": 0.49019607843137253,
+  "hit_rate": 0.49514563106796117,
   "best_day": 0.04430282798936428,
   "worst_day": -0.046071339409629854,
   "first": "2026-07-23",
-  "last": "2026-12-15"
+  "last": "2026-12-16"
  },
  "stats_live": {
-  "days": 46,
-  "active_days": 45,
-  "total_return": -0.03247167614148727,
+  "days": 47,
+  "active_days": 46,
+  "total_return": -0.02149061901790572,
   "cagr": null,
-  "sharpe": -0.7191281881770576,
+  "sharpe": -0.4267846053811258,
   "max_drawdown": -0.11108477215417667,
-  "hit_rate": 0.5333333333333333,
+  "hit_rate": 0.5434782608695652,
   "best_day": 0.024612551600594317,
   "worst_day": -0.03319357570346615,
   "first": "2026-10-12",
-  "last": "2026-12-15"
+  "last": "2026-12-16"
  },
  "stats_backtest": {
   "days": 57,
@@ -49,17 +49,17 @@
   "last": "2026-10-09"
  },
  "bm_live": {
-  "days": 46,
-  "active_days": 46,
-  "total_return": -0.11164523000505866,
+  "days": 47,
+  "active_days": 47,
+  "total_return": -0.12703488061487034,
   "cagr": null,
-  "sharpe": -2.336330310502189,
+  "sharpe": -2.646087900882158,
   "max_drawdown": -0.13128157404210017,
-  "hit_rate": 0.43478260869565216,
+  "hit_rate": 0.425531914893617,
   "best_day": 0.04122973,
   "worst_day": -0.03634449,
   "first": "2026-10-12",
-  "last": "2026-12-15"
+  "last": "2026-12-16"
  },
  "bm_backtest": {
   "days": 57,
@@ -795,7 +795,14 @@
    "ret": 0.004552397974582272,
    "reconstructed": false,
    "n_trades": 6,
-   "bm": 0.00075859
+   "bm": 0.00076227
+  },
+  {
+   "date": "2026-12-16",
+   "ret": 0.011349597580553483,
+   "reconstructed": false,
+   "n_trades": 6,
+   "bm": -0.01732738
   }
  ],
  "trades": [
@@ -7563,6 +7570,72 @@
    "exit_price": 100.6,
    "ret": 0.00887,
    "residual": -0.03642
+  },
+  {
+   "date": "2026-12-16",
+   "ticker": "BRSAN",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 679.5,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "residual": 0.0209
+  },
+  {
+   "date": "2026-12-16",
+   "ticker": "TOASO",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 278.75,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "residual": 0.01976
+  },
+  {
+   "date": "2026-12-16",
+   "ticker": "TUPRS",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 324.75,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "residual": 0.02492
+  },
+  {
+   "date": "2026-12-16",
+   "ticker": "ASELS",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 350.5,
+   "exit_time": "closing auction",
+   "exit_price": 340.25,
+   "ret": 0.02924,
+   "residual": -0.02878
+  },
+  {
+   "date": "2026-12-16",
+   "ticker": "HALKB",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 36.12,
+   "exit_time": "closing auction",
+   "exit_price": 35.64,
+   "ret": 0.01329,
+   "residual": -0.03201
+  },
+  {
+   "date": "2026-12-16",
+   "ticker": "VAKBN",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 27.38,
+   "exit_time": "closing auction",
+   "exit_price": 26.72,
+   "ret": 0.02411,
+   "residual": -0.03747
   }
  ],
  "holdings": null
