@@ -50,11 +50,11 @@
  "bm_live": {
   "days": 46,
   "active_days": 46,
-  "total_return": -0.11164523000505866,
+  "total_return": -0.11677484778703207,
   "cagr": null,
-  "sharpe": -2.336330310502189,
+  "sharpe": -2.4572289573233865,
   "max_drawdown": -0.13128157404210017,
-  "hit_rate": 0.43478260869565216,
+  "hit_rate": 0.41304347826086957,
   "best_day": 0.04122973,
   "worst_day": -0.03634449,
   "first": "2026-10-12",
@@ -437,7 +437,7 @@
    "ret": 0.0,
    "reconstructed": false,
    "n_trades": 0,
-   "bm": 0.00075859
+   "bm": -0.00502008
   }
  ],
  "trades": [
