@@ -8,32 +8,32 @@
  ],
  "live_start": "2026-10-02",
  "recorded_from": "2026-10-12",
- "last_session": "2026-12-16",
+ "last_session": "2026-12-17",
  "stats": {
-  "days": 104,
-  "active_days": 103,
-  "total_return": 0.06923341093659308,
+  "days": 105,
+  "active_days": 104,
+  "total_return": 0.06412087945976408,
   "cagr": null,
-  "sharpe": 1.0319544508573266,
+  "sharpe": 0.9586163821347247,
   "max_drawdown": -0.060629549728883236,
-  "hit_rate": 0.6116504854368932,
+  "hit_rate": 0.6057692307692307,
   "best_day": 0.0241494701050248,
   "worst_day": -0.0358389639118445,
   "first": "2026-07-22",
-  "last": "2026-12-16"
+  "last": "2026-12-17"
  },
  "stats_live": {
-  "days": 47,
-  "active_days": 46,
-  "total_return": 0.008230439699441705,
+  "days": 48,
+  "active_days": 47,
+  "total_return": 0.003409593468733929,
   "cagr": null,
-  "sharpe": 0.3756244174788414,
-  "max_drawdown": -0.04829325616615865,
-  "hit_rate": 0.6086956521739131,
+  "sharpe": 0.19511676317943016,
+  "max_drawdown": -0.05284383477209553,
+  "hit_rate": 0.5957446808510638,
   "best_day": 0.0184623481688868,
   "worst_day": -0.0204505107051351,
   "first": "2026-10-12",
-  "last": "2026-12-16"
+  "last": "2026-12-17"
  },
  "stats_backtest": {
   "days": 57,
@@ -49,17 +49,17 @@
   "last": "2026-10-09"
  },
  "bm_live": {
-  "days": 47,
-  "active_days": 47,
-  "total_return": -0.12703408997621768,
+  "days": 48,
+  "active_days": 48,
+  "total_return": -0.11206097868748977,
   "cagr": null,
-  "sharpe": -2.6460724351125937,
+  "sharpe": -2.2374513131644194,
   "max_drawdown": -0.13128157404210017,
-  "hit_rate": 0.425531914893617,
+  "hit_rate": 0.4375,
   "best_day": 0.04122973,
   "worst_day": -0.03634449,
   "first": "2026-10-12",
-  "last": "2026-12-16"
+  "last": "2026-12-17"
  },
  "bm_backtest": {
   "days": 57,
@@ -803,6 +803,13 @@
    "reconstructed": false,
    "n_trades": 3,
    "bm": -0.01732649
+  },
+  {
+   "date": "2026-12-17",
+   "ret": -0.0047814924454621,
+   "reconstructed": false,
+   "n_trades": 3,
+   "bm": 0.017152
   }
  ],
  "trades": [
@@ -6499,10 +6506,10 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 1.86,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
-   "note": "pending (S10c sizing set at execution)"
+   "exit_time": "opening auction 2026-12-17",
+   "exit_price": 1.76,
+   "ret": -0.05376,
+   "note": ""
   },
   {
    "date": "2026-12-16",
@@ -6510,10 +6517,10 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 1.22,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
-   "note": "pending (S10c sizing set at execution)"
+   "exit_time": "opening auction 2026-12-17",
+   "exit_price": 1.24,
+   "ret": 0.01639,
+   "note": ""
   },
   {
    "date": "2026-12-16",
@@ -6521,6 +6528,39 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 98.45,
+   "exit_time": "opening auction 2026-12-17",
+   "exit_price": 99.6,
+   "ret": 0.01168,
+   "note": ""
+  },
+  {
+   "date": "2026-12-17",
+   "ticker": "DOHOL",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 17.87,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "note": "pending (S10c sizing set at execution)"
+  },
+  {
+   "date": "2026-12-17",
+   "ticker": "KCHOL",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 179.6,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "note": "pending (S10c sizing set at execution)"
+  },
+  {
+   "date": "2026-12-17",
+   "ticker": "TUPRS",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 328.25,
    "exit_time": "next opening auction",
    "exit_price": null,
    "ret": null,
