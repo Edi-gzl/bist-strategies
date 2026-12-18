@@ -8,32 +8,32 @@
  ],
  "live_start": "2026-10-02",
  "recorded_from": "2026-10-12",
- "last_session": "2026-12-17",
+ "last_session": "2026-12-18",
  "stats": {
-  "days": 105,
-  "active_days": 104,
-  "total_return": 0.1555296300250668,
+  "days": 106,
+  "active_days": 105,
+  "total_return": 0.15018327160092282,
   "cagr": null,
-  "sharpe": 2.0785812446388428,
+  "sharpe": 2.002526608376769,
   "max_drawdown": -0.06219827627501995,
-  "hit_rate": 0.6346153846153846,
+  "hit_rate": 0.6285714285714286,
   "best_day": 0.026707401254871,
   "worst_day": -0.035592108016108,
   "first": "2026-07-22",
-  "last": "2026-12-17"
+  "last": "2026-12-18"
  },
  "stats_live": {
-  "days": 48,
-  "active_days": 47,
-  "total_return": 0.049883282870504475,
+  "days": 49,
+  "active_days": 48,
+  "total_return": 0.04502572475352129,
   "cagr": null,
-  "sharpe": 1.6742490962882104,
-  "max_drawdown": -0.047379098565563216,
-  "hit_rate": 0.6382978723404256,
+  "sharpe": 1.502389461785373,
+  "max_drawdown": -0.05178664697372426,
+  "hit_rate": 0.625,
   "best_day": 0.026707401254871,
   "worst_day": -0.0204505107051351,
   "first": "2026-10-12",
-  "last": "2026-12-17"
+  "last": "2026-12-18"
  },
  "stats_backtest": {
   "days": 57,
@@ -49,17 +49,17 @@
   "last": "2026-10-09"
  },
  "bm_live": {
-  "days": 48,
-  "active_days": 48,
-  "total_return": -0.1120577137949863,
+  "days": 49,
+  "active_days": 49,
+  "total_return": -0.10240012495157458,
   "cagr": null,
-  "sharpe": -2.2373641451750617,
+  "sharpe": -1.9871541682617582,
   "max_drawdown": -0.13128157404210017,
-  "hit_rate": 0.4375,
+  "hit_rate": 0.4489795918367347,
   "best_day": 0.04122973,
   "worst_day": -0.03634449,
   "first": "2026-10-12",
-  "last": "2026-12-17"
+  "last": "2026-12-18"
  },
  "bm_backtest": {
   "days": 57,
@@ -810,6 +810,13 @@
    "reconstructed": false,
    "n_trades": 3,
    "bm": 0.01715574
+  },
+  {
+   "date": "2026-12-18",
+   "ret": -0.0046267601325187,
+   "reconstructed": false,
+   "n_trades": 6,
+   "bm": 0.01087637
   }
  ],
  "trades": [
@@ -7023,10 +7030,10 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 17.87,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
-   "note": "pending"
+   "exit_time": "opening auction 2026-12-18",
+   "exit_price": 17.94,
+   "ret": 0.01356,
+   "note": ""
   },
   {
    "date": "2026-12-17",
@@ -7034,10 +7041,10 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 179.6,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
-   "note": "pending"
+   "exit_time": "opening auction 2026-12-18",
+   "exit_price": 180.2,
+   "ret": 0.00334,
+   "note": ""
   },
   {
    "date": "2026-12-17",
@@ -7045,10 +7052,76 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 328.25,
+   "exit_time": "opening auction 2026-12-18",
+   "exit_price": 331.5,
+   "ret": 0.0099,
+   "note": ""
+  },
+  {
+   "date": "2026-12-18",
+   "ticker": "FROTO",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 63.15,
    "exit_time": "next opening auction",
    "exit_price": null,
    "ret": null,
    "note": "pending"
+  },
+  {
+   "date": "2026-12-18",
+   "ticker": "HEKTS",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 1.47,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "note": "pending"
+  },
+  {
+   "date": "2026-12-18",
+   "ticker": "VESTL",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 12.4,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "note": "pending"
+  },
+  {
+   "date": "2026-12-18",
+   "ticker": "ASELS",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 345.5,
+   "exit_time": "closing auction",
+   "exit_price": 354.25,
+   "ret": -0.02533,
+   "note": ""
+  },
+  {
+   "date": "2026-12-18",
+   "ticker": "GARAN",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 139.0,
+   "exit_time": "closing auction",
+   "exit_price": 139.8,
+   "ret": -0.00576,
+   "note": ""
+  },
+  {
+   "date": "2026-12-18",
+   "ticker": "HEKTS",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 1.43,
+   "exit_time": "closing auction",
+   "exit_price": 1.47,
+   "ret": -0.02797,
+   "note": ""
   }
  ],
  "holdings": null

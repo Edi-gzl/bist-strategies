@@ -8,32 +8,32 @@
  ],
  "live_start": "2026-10-02",
  "recorded_from": "2026-10-12",
- "last_session": "2026-12-17",
+ "last_session": "2026-12-18",
  "stats": {
-  "days": 105,
-  "active_days": 104,
-  "total_return": 0.06412087945976408,
+  "days": 106,
+  "active_days": 105,
+  "total_return": 0.06274342073897632,
   "cagr": null,
-  "sharpe": 0.9586163821347247,
+  "sharpe": 0.9358773782196952,
   "max_drawdown": -0.060629549728883236,
-  "hit_rate": 0.6057692307692307,
+  "hit_rate": 0.6,
   "best_day": 0.0241494701050248,
   "worst_day": -0.0358389639118445,
   "first": "2026-07-22",
-  "last": "2026-12-17"
+  "last": "2026-12-18"
  },
  "stats_live": {
-  "days": 48,
-  "active_days": 47,
-  "total_return": 0.003409593468733929,
+  "days": 49,
+  "active_days": 48,
+  "total_return": 0.0021107228970491665,
   "cagr": null,
-  "sharpe": 0.19511676317943016,
-  "max_drawdown": -0.05284383477209553,
-  "hit_rate": 0.5957446808510638,
+  "sharpe": 0.14609479670516512,
+  "max_drawdown": -0.054069887699845,
+  "hit_rate": 0.5833333333333334,
   "best_day": 0.0184623481688868,
   "worst_day": -0.0204505107051351,
   "first": "2026-10-12",
-  "last": "2026-12-17"
+  "last": "2026-12-18"
  },
  "stats_backtest": {
   "days": 57,
@@ -49,17 +49,17 @@
   "last": "2026-10-09"
  },
  "bm_live": {
-  "days": 48,
-  "active_days": 48,
-  "total_return": -0.1120577137949863,
+  "days": 49,
+  "active_days": 49,
+  "total_return": -0.10240012495157458,
   "cagr": null,
-  "sharpe": -2.2373641451750617,
+  "sharpe": -1.9871541682617582,
   "max_drawdown": -0.13128157404210017,
-  "hit_rate": 0.4375,
+  "hit_rate": 0.4489795918367347,
   "best_day": 0.04122973,
   "worst_day": -0.03634449,
   "first": "2026-10-12",
-  "last": "2026-12-17"
+  "last": "2026-12-18"
  },
  "bm_backtest": {
   "days": 57,
@@ -808,8 +808,15 @@
    "date": "2026-12-17",
    "ret": -0.0047814924454621,
    "reconstructed": false,
-   "n_trades": 3,
+   "n_trades": 1,
    "bm": 0.01715574
+  },
+  {
+   "date": "2026-12-18",
+   "ret": -0.0012944569995536,
+   "reconstructed": false,
+   "n_trades": 6,
+   "bm": 0.01087637
   }
  ],
  "trades": [
@@ -6539,32 +6546,76 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 17.87,
+   "exit_time": "opening auction 2026-12-18",
+   "exit_price": 17.94,
+   "ret": 0.01356,
+   "note": "A3: whole long leg in top pick"
+  },
+  {
+   "date": "2026-12-18",
+   "ticker": "FROTO",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 63.15,
    "exit_time": "next opening auction",
    "exit_price": null,
    "ret": null,
    "note": "pending (S10c sizing set at execution)"
   },
   {
-   "date": "2026-12-17",
-   "ticker": "KCHOL",
+   "date": "2026-12-18",
+   "ticker": "HEKTS",
    "side": "LONG",
    "entry_time": "closing auction",
-   "entry_price": 179.6,
+   "entry_price": 1.47,
    "exit_time": "next opening auction",
    "exit_price": null,
    "ret": null,
    "note": "pending (S10c sizing set at execution)"
   },
   {
-   "date": "2026-12-17",
-   "ticker": "TUPRS",
+   "date": "2026-12-18",
+   "ticker": "VESTL",
    "side": "LONG",
    "entry_time": "closing auction",
-   "entry_price": 328.25,
+   "entry_price": 12.4,
    "exit_time": "next opening auction",
    "exit_price": null,
    "ret": null,
    "note": "pending (S10c sizing set at execution)"
+  },
+  {
+   "date": "2026-12-18",
+   "ticker": "ASELS",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 345.5,
+   "exit_time": "closing auction",
+   "exit_price": 354.25,
+   "ret": -0.02533,
+   "note": ""
+  },
+  {
+   "date": "2026-12-18",
+   "ticker": "GARAN",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 139.0,
+   "exit_time": "closing auction",
+   "exit_price": 139.8,
+   "ret": -0.00576,
+   "note": ""
+  },
+  {
+   "date": "2026-12-18",
+   "ticker": "HEKTS",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 1.43,
+   "exit_time": "closing auction",
+   "exit_price": 1.47,
+   "ret": -0.02797,
+   "note": ""
   }
  ],
  "holdings": null
