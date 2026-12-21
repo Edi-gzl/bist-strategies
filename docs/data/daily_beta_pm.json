@@ -8,32 +8,32 @@
  ],
  "live_start": "2026-10-02",
  "recorded_from": "2026-10-12",
- "last_session": "2026-12-18",
+ "last_session": "2026-12-21",
  "stats": {
-  "days": 106,
-  "active_days": 105,
-  "total_return": -0.03284010940963178,
+  "days": 107,
+  "active_days": 106,
+  "total_return": -0.03215406628395001,
   "cagr": null,
-  "sharpe": -0.24726975573843116,
+  "sharpe": -0.23855527944175983,
   "max_drawdown": -0.1361998812712314,
-  "hit_rate": 0.5047619047619047,
+  "hit_rate": 0.5094339622641509,
   "best_day": 0.04430282798936428,
   "worst_day": -0.046071339409629854,
   "first": "2026-07-23",
-  "last": "2026-12-18"
+  "last": "2026-12-21"
  },
  "stats_live": {
-  "days": 49,
-  "active_days": 48,
-  "total_return": -0.018129443465468298,
+  "days": 50,
+  "active_days": 49,
+  "total_return": -0.017432965507507614,
   "cagr": null,
-  "sharpe": -0.3352937739499616,
+  "sharpe": -0.31506496147696805,
   "max_drawdown": -0.11108477215417667,
-  "hit_rate": 0.5625,
+  "hit_rate": 0.5714285714285714,
   "best_day": 0.024612551600594317,
   "worst_day": -0.03319357570346615,
   "first": "2026-10-12",
-  "last": "2026-12-18"
+  "last": "2026-12-21"
  },
  "stats_backtest": {
   "days": 57,
@@ -49,17 +49,17 @@
   "last": "2026-10-09"
  },
  "bm_live": {
-  "days": 49,
-  "active_days": 49,
-  "total_return": -0.10239686620338428,
+  "days": 50,
+  "active_days": 50,
+  "total_return": -0.09607612445581515,
   "cagr": null,
-  "sharpe": -1.987075010823803,
+  "sharpe": -1.825157863182688,
   "max_drawdown": -0.13128157404210017,
-  "hit_rate": 0.4489795918367347,
+  "hit_rate": 0.46,
   "best_day": 0.04122973,
   "worst_day": -0.03634449,
   "first": "2026-10-12",
-  "last": "2026-12-18"
+  "last": "2026-12-21"
  },
  "bm_backtest": {
   "days": 57,
@@ -817,6 +817,13 @@
    "reconstructed": false,
    "n_trades": 6,
    "bm": 0.01088004
+  },
+  {
+   "date": "2026-12-21",
+   "ret": 0.000709337858565437,
+   "reconstructed": false,
+   "n_trades": 6,
+   "bm": 0.0070418
   }
  ],
  "trades": [
@@ -7723,9 +7730,9 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 1.47,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
+   "exit_time": "opening auction 2026-12-21",
+   "exit_price": 1.47,
+   "ret": 0.0,
    "residual": 0.03001
   },
   {
@@ -7734,9 +7741,9 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 347.5,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
+   "exit_time": "opening auction 2026-12-21",
+   "exit_price": 349.75,
+   "ret": 0.00647,
    "residual": 0.04604
   },
   {
@@ -7745,9 +7752,9 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 12.4,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
+   "exit_time": "opening auction 2026-12-21",
+   "exit_price": 12.25,
+   "ret": -0.0121,
    "residual": 0.02718
   },
   {
@@ -7782,6 +7789,72 @@
    "exit_price": 3.41,
    "ret": -0.00294,
    "residual": -0.02673
+  },
+  {
+   "date": "2026-12-21",
+   "ticker": "AKBNK",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 58.85,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "residual": 0.03409
+  },
+  {
+   "date": "2026-12-21",
+   "ticker": "HALKB",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 36.24,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "residual": 0.03555
+  },
+  {
+   "date": "2026-12-21",
+   "ticker": "ISCTR",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 11.42,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "residual": 0.03066
+  },
+  {
+   "date": "2026-12-21",
+   "ticker": "TRALT",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 33.4,
+   "exit_time": "closing auction",
+   "exit_price": 32.88,
+   "ret": 0.01557,
+   "residual": -0.02926
+  },
+  {
+   "date": "2026-12-21",
+   "ticker": "TRMET",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 101.0,
+   "exit_time": "closing auction",
+   "exit_price": 99.9,
+   "ret": 0.01089,
+   "residual": -0.02475
+  },
+  {
+   "date": "2026-12-21",
+   "ticker": "VAKBN",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 26.46,
+   "exit_time": "closing auction",
+   "exit_price": 26.74,
+   "ret": -0.01058,
+   "residual": -0.01733
   }
  ],
  "holdings": null
