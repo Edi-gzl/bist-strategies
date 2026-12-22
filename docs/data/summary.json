@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T03:03:12+00:00",
+ "generated_at": "2026-12-22T12:07:50+00:00",
  "live_start": "2026-10-02",
  "recorded_from": "2026-10-12",
  "last_session": "2026-12-21",
@@ -11,9 +11,9 @@
    "stats": {
     "days": 1745,
     "active_days": 1745,
-    "total_return": 34.59911247763931,
-    "cagr": 0.6751256007124973,
-    "sharpe": 2.5501496968249295,
+    "total_return": 34.599112422855576,
+    "cagr": 0.6751256003402215,
+    "sharpe": 2.550149695772022,
     "max_drawdown": -0.3340462048968582,
     "hit_rate": 0.6297994269340974,
     "best_day": 0.13045770691641703,
@@ -24,9 +24,9 @@
    "stats_live": {
     "days": 50,
     "active_days": 50,
-    "total_return": -0.11257346348808384,
+    "total_return": -0.11257346485375097,
     "cagr": null,
-    "sharpe": -3.203041597673324,
+    "sharpe": -3.2030416437200815,
     "max_drawdown": -0.1253559554389604,
     "hit_rate": 0.38,
     "best_day": 0.030097196646314828,
@@ -75,7 +75,7 @@
    },
    "today": {
     "date": "2026-12-21",
-    "ret": 0.0022394845642013106,
+    "ret": 0.0022394830218477324,
     "trades": []
    }
   },
@@ -85,9 +85,9 @@
    "stats": {
     "days": 4760,
     "active_days": 4586,
-    "total_return": 26.33461992509169,
-    "cagr": 0.19141010308084994,
-    "sharpe": 0.7449918525893708,
+    "total_return": 26.334620221357582,
+    "cagr": 0.19141010376448375,
+    "sharpe": 0.7449918545294701,
     "max_drawdown": -0.505397996492563,
     "hit_rate": 0.5183166157871784,
     "best_day": 0.09937886037252985,
@@ -98,9 +98,9 @@
    "stats_live": {
     "days": 50,
     "active_days": 47,
-    "total_return": -0.0953869920681435,
+    "total_return": -0.09538698226350817,
     "cagr": null,
-    "sharpe": -1.408568073444432,
+    "sharpe": -1.40856789605305,
     "max_drawdown": -0.17342892046533365,
     "hit_rate": 0.3829787234042553,
     "best_day": 0.05275180183691656,
@@ -149,7 +149,7 @@
    },
    "today": {
     "date": "2026-12-21",
-    "ret": 0.007034310559661694,
+    "ret": 0.007034321474388927,
     "trades": []
    }
   },
@@ -159,9 +159,9 @@
    "stats": {
     "days": 107,
     "active_days": 106,
-    "total_return": -0.03215406628395001,
+    "total_return": -0.03215407247975366,
     "cagr": null,
-    "sharpe": -0.23855527944175983,
+    "sharpe": -0.238555347805506,
     "max_drawdown": -0.1361998812712314,
     "hit_rate": 0.5094339622641509,
     "best_day": 0.04430282798936428,
@@ -172,9 +172,9 @@
    "stats_live": {
     "days": 50,
     "active_days": 49,
-    "total_return": -0.017432965507507614,
+    "total_return": -0.017432971797550434,
     "cagr": null,
-    "sharpe": -0.31506496147696805,
+    "sharpe": -0.31506511441739593,
     "max_drawdown": -0.11108477215417667,
     "hit_rate": 0.5714285714285714,
     "best_day": 0.024612551600594317,
@@ -223,7 +223,7 @@
    },
    "today": {
     "date": "2026-12-21",
-    "ret": 0.000709337858565437,
+    "ret": 0.0007093314523819645,
     "trades": [
      {
       "date": "2026-12-21",
@@ -231,9 +231,9 @@
       "side": "LONG",
       "entry_time": "closing auction",
       "entry_price": 58.85,
-      "exit_time": "next opening auction",
-      "exit_price": null,
-      "ret": null,
+      "exit_time": "opening auction 2026-12-22",
+      "exit_price": 58.85,
+      "ret": 0.0,
       "residual": 0.03409
      },
      {
@@ -242,9 +242,9 @@
       "side": "LONG",
       "entry_time": "closing auction",
       "entry_price": 36.24,
-      "exit_time": "next opening auction",
-      "exit_price": null,
-      "ret": null,
+      "exit_time": "opening auction 2026-12-22",
+      "exit_price": 36.2,
+      "ret": -0.0011,
       "residual": 0.03555
      },
      {
@@ -253,9 +253,9 @@
       "side": "LONG",
       "entry_time": "closing auction",
       "entry_price": 11.42,
-      "exit_time": "next opening auction",
-      "exit_price": null,
-      "ret": null,
+      "exit_time": "opening auction 2026-12-22",
+      "exit_price": 11.41,
+      "ret": -0.00088,
       "residual": 0.03066
      },
      {
@@ -300,9 +300,9 @@
    "stats": {
     "days": 56,
     "active_days": 36,
-    "total_return": 0.05754921043357908,
+    "total_return": 0.05754923055758776,
     "cagr": null,
-    "sharpe": 1.22223874346837,
+    "sharpe": 1.2222391026917219,
     "max_drawdown": -0.08745980408295784,
     "hit_rate": 0.7222222222222222,
     "best_day": 0.023598982516243594,
@@ -313,9 +313,9 @@
    "stats_live": {
     "days": 50,
     "active_days": 33,
-    "total_return": 0.08024438565321601,
+    "total_return": 0.08024440620908946,
     "cagr": null,
-    "sharpe": 1.7609843954144164,
+    "sharpe": 1.7609847738241107,
     "max_drawdown": -0.08745980408295784,
     "hit_rate": 0.7575757575757576,
     "best_day": 0.023598982516243594,
@@ -364,7 +364,7 @@
    },
    "today": {
     "date": "2026-12-21",
-    "ret": 0.011615671908453029,
+    "ret": 0.011615691158396668,
     "trades": [
      {
       "date": "2026-12-21",
@@ -387,9 +387,9 @@
    "stats": {
     "days": 56,
     "active_days": 34,
-    "total_return": -0.006597699780718336,
+    "total_return": -0.0065977290255616605,
     "cagr": null,
-    "sharpe": 0.07914623637386739,
+    "sharpe": 0.07914584064456696,
     "max_drawdown": -0.14780288279882137,
     "hit_rate": 0.5882352941176471,
     "best_day": 0.0578934565450715,
@@ -400,9 +400,9 @@
    "stats_live": {
     "days": 50,
     "active_days": 29,
-    "total_return": 0.015962193684798898,
+    "total_return": 0.015962163775813165,
     "cagr": null,
-    "sharpe": 0.40148861885198694,
+    "sharpe": 0.4014881935977744,
     "max_drawdown": -0.14780288279882114,
     "hit_rate": 0.5862068965517241,
     "best_day": 0.0578934565450715,
@@ -451,7 +451,7 @@
    },
    "today": {
     "date": "2026-12-21",
-    "ret": 0.01132291779768757,
+    "ret": 0.011322888025277866,
     "trades": [
      {
       "date": "2026-12-21",
@@ -697,12 +697,10 @@
  ],
  "failures": {},
  "incomplete_sessions": [],
- "repaired_sessions": [
-  "2026-12-21"
- ],
+ "repaired_sessions": [],
  "benchmark": {
   "id": "xu100",
   "name": "BIST 100 (XU100)",
-  "last": "2026-12-21"
+  "last": "2026-12-22"
  }
 }
