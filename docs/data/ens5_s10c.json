@@ -8,32 +8,32 @@
  ],
  "live_start": "2026-10-02",
  "recorded_from": "2026-10-12",
- "last_session": "2026-12-21",
+ "last_session": "2026-12-22",
  "stats": {
-  "days": 107,
-  "active_days": 106,
-  "total_return": 0.053484658150571684,
+  "days": 108,
+  "active_days": 107,
+  "total_return": 0.05936418753536321,
   "cagr": null,
-  "sharpe": 0.8075495104729672,
+  "sharpe": 0.8799949227262441,
   "max_drawdown": -0.0623109571471816,
-  "hit_rate": 0.5943396226415094,
+  "hit_rate": 0.5981308411214953,
   "best_day": 0.0241494701050248,
   "worst_day": -0.0358389639118445,
   "first": "2026-07-22",
-  "last": "2026-12-21"
+  "last": "2026-12-22"
  },
  "stats_live": {
-  "days": 50,
-  "active_days": 49,
-  "total_return": -0.006619799531541015,
+  "days": 51,
+  "active_days": 50,
+  "total_return": -0.0010757149226794382,
   "cagr": null,
-  "sharpe": -0.1672558969863069,
+  "sharpe": 0.031220211513958648,
   "max_drawdown": -0.06231095714718171,
-  "hit_rate": 0.5714285714285714,
+  "hit_rate": 0.58,
   "best_day": 0.0184623481688868,
   "worst_day": -0.0204505107051351,
   "first": "2026-10-12",
-  "last": "2026-12-21"
+  "last": "2026-12-22"
  },
  "stats_backtest": {
   "days": 57,
@@ -49,17 +49,17 @@
   "last": "2026-10-09"
  },
  "bm_live": {
-  "days": 50,
-  "active_days": 50,
-  "total_return": -0.09522256670779405,
+  "days": 51,
+  "active_days": 51,
+  "total_return": -0.10827161066615887,
   "cagr": null,
-  "sharpe": -1.8055320290877872,
+  "sharpe": -2.052359083458579,
   "max_drawdown": -0.13128157404210017,
-  "hit_rate": 0.46,
+  "hit_rate": 0.45098039215686275,
   "best_day": 0.04122973,
   "worst_day": -0.03634449,
   "first": "2026-10-12",
-  "last": "2026-12-21"
+  "last": "2026-12-22"
  },
  "bm_backtest": {
   "days": 57,
@@ -822,8 +822,15 @@
    "date": "2026-12-21",
    "ret": -0.0017692713229474,
    "reconstructed": false,
-   "n_trades": 3,
+   "n_trades": 1,
    "bm": 0.00799273
+  },
+  {
+   "date": "2026-12-22",
+   "ret": 0.0055810299080323,
+   "reconstructed": false,
+   "n_trades": 6,
+   "bm": -0.01442238
   }
  ],
  "trades": [
@@ -6630,32 +6637,76 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 140.8,
+   "exit_time": "opening auction 2026-12-22",
+   "exit_price": 140.9,
+   "ret": 0.00071,
+   "note": "A3: whole long leg in top pick"
+  },
+  {
+   "date": "2026-12-22",
+   "ticker": "BRSAN",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 681.5,
    "exit_time": "next opening auction",
    "exit_price": null,
    "ret": null,
    "note": "pending (S10c sizing set at execution)"
   },
   {
-   "date": "2026-12-21",
-   "ticker": "HALKB",
+   "date": "2026-12-22",
+   "ticker": "KONTR",
    "side": "LONG",
    "entry_time": "closing auction",
-   "entry_price": 36.24,
+   "entry_price": 1.7,
    "exit_time": "next opening auction",
    "exit_price": null,
    "ret": null,
    "note": "pending (S10c sizing set at execution)"
   },
   {
-   "date": "2026-12-21",
-   "ticker": "OYAKC",
+   "date": "2026-12-22",
+   "ticker": "ODAS",
    "side": "LONG",
    "entry_time": "closing auction",
-   "entry_price": 17.55,
+   "entry_price": 3.2,
    "exit_time": "next opening auction",
    "exit_price": null,
    "ret": null,
    "note": "pending (S10c sizing set at execution)"
+  },
+  {
+   "date": "2026-12-22",
+   "ticker": "CIMSA",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 40.66,
+   "exit_time": "closing auction",
+   "exit_price": 39.9,
+   "ret": 0.01869,
+   "note": "short leg halved (momentum streak)"
+  },
+  {
+   "date": "2026-12-22",
+   "ticker": "PGSUS",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 171.3,
+   "exit_time": "closing auction",
+   "exit_price": 164.8,
+   "ret": 0.03795,
+   "note": "short leg halved (momentum streak)"
+  },
+  {
+   "date": "2026-12-22",
+   "ticker": "TRMET",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 99.5,
+   "exit_time": "closing auction",
+   "exit_price": 98.0,
+   "ret": 0.01508,
+   "note": "short leg halved (momentum streak)"
   }
  ],
  "holdings": null

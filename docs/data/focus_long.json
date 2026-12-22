@@ -7,32 +7,32 @@
  ],
  "live_start": "2026-10-02",
  "recorded_from": "2026-10-12",
- "last_session": "2026-12-21",
+ "last_session": "2026-12-22",
  "stats": {
-  "days": 4760,
-  "active_days": 4586,
-  "total_return": 26.334620221357582,
-  "cagr": 0.19141010376448375,
-  "sharpe": 0.7449918545294701,
+  "days": 4761,
+  "active_days": 4587,
+  "total_return": 25.93496006725486,
+  "cagr": 0.19043784439385414,
+  "sharpe": 0.7422187900858576,
   "max_drawdown": -0.505397996492563,
-  "hit_rate": 0.5183166157871784,
+  "hit_rate": 0.5182036189230433,
   "best_day": 0.09937886037252985,
   "worst_day": -0.16513754172159267,
   "first": "2008-05-16",
-  "last": "2026-12-21"
+  "last": "2026-12-22"
  },
  "stats_live": {
-  "days": 50,
-  "active_days": 47,
-  "total_return": -0.09538698226350817,
+  "days": 51,
+  "active_days": 48,
+  "total_return": -0.10861335142994033,
   "cagr": null,
-  "sharpe": -1.40856789605305,
+  "sharpe": -1.614954718530505,
   "max_drawdown": -0.17342892046533365,
-  "hit_rate": 0.3829787234042553,
+  "hit_rate": 0.375,
   "best_day": 0.05275180183691656,
   "worst_day": -0.05530361103630535,
   "first": "2026-10-12",
-  "last": "2026-12-21"
+  "last": "2026-12-22"
  },
  "stats_backtest": {
   "days": 4710,
@@ -48,17 +48,17 @@
   "last": "2026-10-09"
  },
  "bm_live": {
-  "days": 50,
-  "active_days": 50,
-  "total_return": -0.09522256670779405,
+  "days": 51,
+  "active_days": 51,
+  "total_return": -0.10827161066615887,
   "cagr": null,
-  "sharpe": -1.8055320290877872,
+  "sharpe": -2.052359083458579,
   "max_drawdown": -0.13128157404210017,
-  "hit_rate": 0.46,
+  "hit_rate": 0.45098039215686275,
   "best_day": 0.04122973,
   "worst_day": -0.03634449,
   "first": "2026-10-12",
-  "last": "2026-12-21"
+  "last": "2026-12-22"
  },
  "bm_backtest": {
   "days": 4710,
@@ -33394,6 +33394,13 @@
    "reconstructed": false,
    "n_trades": 0,
    "bm": 0.00799273
+  },
+  {
+   "date": "2026-12-22",
+   "ret": -0.01462102457858383,
+   "reconstructed": false,
+   "n_trades": 0,
+   "bm": -0.01442238
   }
  ],
  "trades": [
