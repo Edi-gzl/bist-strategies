@@ -12,9 +12,9 @@
  "stats": {
   "days": 108,
   "active_days": 107,
-  "total_return": 0.15772969879488485,
+  "total_return": 0.16008100870258368,
   "cagr": null,
-  "sharpe": 2.063105157829278,
+  "sharpe": 2.087326287727944,
   "max_drawdown": -0.06219827627501995,
   "hit_rate": 0.6261682242990654,
   "best_day": 0.026707401254871,
@@ -25,9 +25,9 @@
  "stats_live": {
   "days": 51,
   "active_days": 50,
-  "total_return": 0.051882206448558676,
+  "total_return": 0.054018543675053765,
   "cagr": null,
-  "sharpe": 1.660065622896217,
+  "sharpe": 1.7166921555865848,
   "max_drawdown": -0.05566607608874807,
   "hit_rate": 0.62,
   "best_day": 0.026707401254871,
@@ -827,7 +827,7 @@
   },
   {
    "date": "2026-12-22",
-   "ret": 0.0106961301417695,
+   "ret": 0.012748819838638,
    "reconstructed": false,
    "n_trades": 6,
    "bm": -0.00807349
@@ -7205,17 +7205,6 @@
   },
   {
    "date": "2026-12-22",
-   "ticker": "CIMSA",
-   "side": "SHORT",
-   "entry_time": "opening auction",
-   "entry_price": 40.66,
-   "exit_time": "closing auction",
-   "exit_price": 39.9,
-   "ret": 0.01869,
-   "note": ""
-  },
-  {
-   "date": "2026-12-22",
    "ticker": "PGSUS",
    "side": "SHORT",
    "entry_time": "opening auction",
@@ -7223,6 +7212,17 @@
    "exit_time": "closing auction",
    "exit_price": 164.8,
    "ret": 0.03795,
+   "note": ""
+  },
+  {
+   "date": "2026-12-22",
+   "ticker": "SASA",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 1.29,
+   "exit_time": "closing auction",
+   "exit_price": 1.25,
+   "ret": 0.03101,
    "note": ""
   },
   {
