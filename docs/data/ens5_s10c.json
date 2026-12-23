@@ -12,9 +12,9 @@
  "stats": {
   "days": 108,
   "active_days": 107,
-  "total_return": 0.060445426087160525,
+  "total_return": 0.05936418753536321,
   "cagr": null,
-  "sharpe": 0.893738129416538,
+  "sharpe": 0.8799949227262441,
   "max_drawdown": -0.0623109571471816,
   "hit_rate": 0.5981308411214953,
   "best_day": 0.0241494701050248,
@@ -25,9 +25,9 @@
  "stats_live": {
   "days": 51,
   "active_days": 50,
-  "total_return": -5.616427139198965e-05,
+  "total_return": -0.0010757149226794382,
   "cagr": null,
-  "sharpe": 0.06719322185592569,
+  "sharpe": 0.031220211513958648,
   "max_drawdown": -0.06231095714718171,
   "hit_rate": 0.58,
   "best_day": 0.0184623481688868,
@@ -51,9 +51,9 @@
  "bm_live": {
   "days": 51,
   "active_days": 51,
-  "total_return": -0.10252727826770436,
+  "total_return": -0.10895240139806528,
   "cagr": null,
-  "sharpe": -1.9399609469937642,
+  "sharpe": -2.0652129345584753,
   "max_drawdown": -0.13128157404210017,
   "hit_rate": 0.45098039215686275,
   "best_day": 0.04122973,
@@ -827,10 +827,10 @@
   },
   {
    "date": "2026-12-22",
-   "ret": 0.0066073747564665,
+   "ret": 0.0055810299080323,
    "reconstructed": false,
    "n_trades": 6,
-   "bm": -0.00807349
+   "bm": -0.01517482
   }
  ],
  "trades": [
@@ -6677,6 +6677,17 @@
   },
   {
    "date": "2026-12-22",
+   "ticker": "CIMSA",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 40.66,
+   "exit_time": "closing auction",
+   "exit_price": 39.9,
+   "ret": 0.01869,
+   "note": "short leg halved (momentum streak)"
+  },
+  {
+   "date": "2026-12-22",
    "ticker": "PGSUS",
    "side": "SHORT",
    "entry_time": "opening auction",
@@ -6684,17 +6695,6 @@
    "exit_time": "closing auction",
    "exit_price": 164.8,
    "ret": 0.03795,
-   "note": "short leg halved (momentum streak)"
-  },
-  {
-   "date": "2026-12-22",
-   "ticker": "SASA",
-   "side": "SHORT",
-   "entry_time": "opening auction",
-   "entry_price": 1.29,
-   "exit_time": "closing auction",
-   "exit_price": 1.25,
-   "ret": 0.03101,
    "note": "short leg halved (momentum streak)"
   },
   {
