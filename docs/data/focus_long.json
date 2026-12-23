@@ -7,32 +7,32 @@
  ],
  "live_start": "2026-10-02",
  "recorded_from": "2026-10-12",
- "last_session": "2026-12-22",
+ "last_session": "2026-12-23",
  "stats": {
-  "days": 4761,
-  "active_days": 4587,
-  "total_return": 25.93496006725486,
-  "cagr": 0.19043784439385414,
-  "sharpe": 0.7422187900858576,
+  "days": 4762,
+  "active_days": 4588,
+  "total_return": 25.939834356275075,
+  "cagr": 0.19040566598775976,
+  "sharpe": 0.7421734341685164,
   "max_drawdown": -0.505397996492563,
-  "hit_rate": 0.5182036189230433,
+  "hit_rate": 0.518308631211857,
   "best_day": 0.09937886037252985,
   "worst_day": -0.16513754172159267,
   "first": "2008-05-16",
-  "last": "2026-12-22"
+  "last": "2026-12-23"
  },
  "stats_live": {
-  "days": 51,
-  "active_days": 48,
-  "total_return": -0.10861335142994033,
+  "days": 52,
+  "active_days": 49,
+  "total_return": -0.10845204151364407,
   "cagr": null,
-  "sharpe": -1.614954718530505,
+  "sharpe": -1.596701793836514,
   "max_drawdown": -0.17342892046533365,
-  "hit_rate": 0.375,
+  "hit_rate": 0.3877551020408163,
   "best_day": 0.05275180183691656,
   "worst_day": -0.05530361103630535,
   "first": "2026-10-12",
-  "last": "2026-12-22"
+  "last": "2026-12-23"
  },
  "stats_backtest": {
   "days": 4710,
@@ -48,17 +48,17 @@
   "last": "2026-10-09"
  },
  "bm_live": {
-  "days": 51,
-  "active_days": 51,
-  "total_return": -0.10895240139806528,
+  "days": 52,
+  "active_days": 52,
+  "total_return": -0.104172528033457,
   "cagr": null,
-  "sharpe": -2.0652129345584753,
+  "sharpe": -1.9405555752048225,
   "max_drawdown": -0.13128157404210017,
-  "hit_rate": 0.45098039215686275,
+  "hit_rate": 0.46153846153846156,
   "best_day": 0.04122973,
   "worst_day": -0.03634449,
   "first": "2026-10-12",
-  "last": "2026-12-22"
+  "last": "2026-12-23"
  },
  "bm_backtest": {
   "days": 4710,
@@ -33401,6 +33401,13 @@
    "reconstructed": false,
    "n_trades": 0,
    "bm": -0.01517482
+  },
+  {
+   "date": "2026-12-23",
+   "ret": 0.0001809651474531382,
+   "reconstructed": false,
+   "n_trades": 2,
+   "bm": 0.00536433
   }
  ],
  "trades": [
@@ -37943,6 +37950,28 @@
    "weight": 0.5,
    "entry_time": "closing auction",
    "entry_price": 284.25,
+   "exit_time": null,
+   "exit_price": null,
+   "ret": null
+  },
+  {
+   "date": "2026-12-23",
+   "ticker": "THYAO",
+   "side": "BUY",
+   "weight": 0.5,
+   "entry_time": "closing auction",
+   "entry_price": 339.0,
+   "exit_time": null,
+   "exit_price": null,
+   "ret": null
+  },
+  {
+   "date": "2026-12-23",
+   "ticker": "TAVHL",
+   "side": "SELL",
+   "weight": 0.0,
+   "entry_time": "closing auction",
+   "entry_price": 281.25,
    "exit_time": null,
    "exit_price": null,
    "ret": null
