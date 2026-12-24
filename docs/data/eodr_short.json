@@ -5,32 +5,32 @@
  "deviations": [],
  "live_start": "2026-10-02",
  "recorded_from": "2026-10-12",
- "last_session": "2026-12-23",
+ "last_session": "2026-12-24",
  "stats": {
-  "days": 58,
-  "active_days": 37,
-  "total_return": 0.06459549944585219,
+  "days": 59,
+  "active_days": 38,
+  "total_return": 0.06607021856468731,
   "cagr": null,
-  "sharpe": 1.3291609219079474,
+  "sharpe": 1.344739481541569,
   "max_drawdown": -0.08745980408295784,
-  "hit_rate": 0.7297297297297297,
+  "hit_rate": 0.7368421052631579,
   "best_day": 0.023598982516243594,
   "worst_day": -0.06518663312330142,
   "first": "2026-10-02",
-  "last": "2026-12-23"
+  "last": "2026-12-24"
  },
  "stats_live": {
-  "days": 52,
-  "active_days": 34,
-  "total_return": 0.08744188915480477,
+  "days": 53,
+  "active_days": 35,
+  "total_return": 0.08894825598182354,
   "cagr": null,
-  "sharpe": 1.8640882971283994,
+  "sharpe": 1.875340020337851,
   "max_drawdown": -0.08745980408295784,
-  "hit_rate": 0.7647058823529411,
+  "hit_rate": 0.7714285714285715,
   "best_day": 0.023598982516243594,
   "worst_day": -0.06518663312330142,
   "first": "2026-10-12",
-  "last": "2026-12-23"
+  "last": "2026-12-24"
  },
  "stats_backtest": {
   "days": 6,
@@ -46,17 +46,17 @@
   "last": "2026-10-09"
  },
  "bm_live": {
-  "days": 52,
-  "active_days": 52,
-  "total_return": -0.10733731954850578,
+  "days": 53,
+  "active_days": 53,
+  "total_return": -0.09551276154479993,
   "cagr": null,
-  "sharpe": -2.0103471185925517,
+  "sharpe": -1.7296868658386264,
   "max_drawdown": -0.13128157404210017,
-  "hit_rate": 0.46153846153846156,
+  "hit_rate": 0.4716981132075472,
   "best_day": 0.04122973,
   "worst_day": -0.03634449,
   "first": "2026-10-12",
-  "last": "2026-12-23"
+  "last": "2026-12-24"
  },
  "bm_backtest": {
   "days": 6,
@@ -478,6 +478,13 @@
    "reconstructed": false,
    "n_trades": 1,
    "bm": 0.00181167
+  },
+  {
+   "date": "2026-12-24",
+   "ret": 0.00138523891900988,
+   "reconstructed": false,
+   "n_trades": 1,
+   "bm": 0.01324639
   }
  ],
  "trades": [
@@ -923,6 +930,18 @@
    "exit_price": 10.36,
    "ret": 0.00666,
    "z": -2.71,
+   "fallback_rank": 1
+  },
+  {
+   "date": "2026-12-24",
+   "ticker": "KRDMD",
+   "side": "SHORT",
+   "entry_time": "first 1-min open after 16:00",
+   "entry_price": 33.54,
+   "exit_time": "closing auction",
+   "exit_price": 33.46,
+   "ret": 0.00139,
+   "z": -2.46,
    "fallback_rank": 1
   }
  ],

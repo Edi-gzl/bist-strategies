@@ -8,32 +8,32 @@
  ],
  "live_start": "2026-10-02",
  "recorded_from": "2026-10-12",
- "last_session": "2026-12-23",
+ "last_session": "2026-12-24",
  "stats": {
-  "days": 109,
-  "active_days": 108,
-  "total_return": 0.05744427753922188,
+  "days": 110,
+  "active_days": 109,
+  "total_return": 0.0597307996671137,
   "cagr": null,
-  "sharpe": 0.8504146646380246,
+  "sharpe": 0.8760164483665563,
   "max_drawdown": -0.0623109571471816,
-  "hit_rate": 0.5925925925925926,
+  "hit_rate": 0.5963302752293578,
   "best_day": 0.0241494701050248,
   "worst_day": -0.0358389639118445,
   "first": "2026-07-22",
-  "last": "2026-12-23"
+  "last": "2026-12-24"
  },
  "stats_live": {
-  "days": 52,
-  "active_days": 51,
-  "total_return": -0.0028860882984022007,
+  "days": 53,
+  "active_days": 52,
+  "total_return": -0.000730019112004876,
   "cagr": null,
-  "sharpe": -0.03179958606474847,
+  "sharpe": 0.04286918584953964,
   "max_drawdown": -0.06231095714718171,
-  "hit_rate": 0.5686274509803921,
+  "hit_rate": 0.5769230769230769,
   "best_day": 0.0184623481688868,
   "worst_day": -0.0204505107051351,
   "first": "2026-10-12",
-  "last": "2026-12-23"
+  "last": "2026-12-24"
  },
  "stats_backtest": {
   "days": 57,
@@ -49,17 +49,17 @@
   "last": "2026-10-09"
  },
  "bm_live": {
-  "days": 52,
-  "active_days": 52,
-  "total_return": -0.10733731954850578,
+  "days": 53,
+  "active_days": 53,
+  "total_return": -0.09551276154479993,
   "cagr": null,
-  "sharpe": -2.0103471185925517,
+  "sharpe": -1.7296868658386264,
   "max_drawdown": -0.13128157404210017,
-  "hit_rate": 0.46153846153846156,
+  "hit_rate": 0.4716981132075472,
   "best_day": 0.04122973,
   "worst_day": -0.03634449,
   "first": "2026-10-12",
-  "last": "2026-12-23"
+  "last": "2026-12-24"
  },
  "bm_backtest": {
   "days": 57,
@@ -838,6 +838,13 @@
    "reconstructed": false,
    "n_trades": 6,
    "bm": 0.00181167
+  },
+  {
+   "date": "2026-12-24",
+   "ret": 0.0021623098034185,
+   "reconstructed": false,
+   "n_trades": 3,
+   "bm": 0.01324639
   }
  ],
  "trades": [
@@ -6721,10 +6728,10 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 1.45,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
-   "note": "pending (S10c sizing set at execution)"
+   "exit_time": "opening auction 2026-12-24",
+   "exit_price": 1.45,
+   "ret": 0.0,
+   "note": ""
   },
   {
    "date": "2026-12-23",
@@ -6732,10 +6739,10 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 3.18,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
-   "note": "pending (S10c sizing set at execution)"
+   "exit_time": "opening auction 2026-12-24",
+   "exit_price": 3.21,
+   "ret": 0.00943,
+   "note": ""
   },
   {
    "date": "2026-12-23",
@@ -6743,10 +6750,10 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 168.2,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
-   "note": "pending (S10c sizing set at execution)"
+   "exit_time": "opening auction 2026-12-24",
+   "exit_price": 169.3,
+   "ret": 0.00654,
+   "note": ""
   },
   {
    "date": "2026-12-23",
@@ -6780,6 +6787,39 @@
    "exit_price": 96.9,
    "ret": 0.01021,
    "note": "short leg halved (momentum streak)"
+  },
+  {
+   "date": "2026-12-24",
+   "ticker": "KRDMD",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 33.46,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "note": "pending (S10c sizing set at execution)"
+  },
+  {
+   "date": "2026-12-24",
+   "ticker": "TKFEN",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 180.5,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "note": "pending (S10c sizing set at execution)"
+  },
+  {
+   "date": "2026-12-24",
+   "ticker": "TUPRS",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 348.25,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "note": "pending (S10c sizing set at execution)"
   }
  ],
  "holdings": null
