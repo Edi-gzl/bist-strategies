@@ -7,32 +7,32 @@
  ],
  "live_start": "2026-10-02",
  "recorded_from": "2026-10-12",
- "last_session": "2026-12-24",
+ "last_session": "2026-12-25",
  "stats": {
-  "days": 59,
-  "active_days": 35,
-  "total_return": -0.042979513904661926,
+  "days": 60,
+  "active_days": 36,
+  "total_return": -0.07970623264464871,
   "cagr": null,
-  "sharpe": -0.388389741911282,
+  "sharpe": -0.8445320859406077,
   "max_drawdown": -0.14780288279882137,
-  "hit_rate": 0.5714285714285714,
+  "hit_rate": 0.5555555555555556,
   "best_day": 0.0578934565450715,
   "worst_day": -0.0655520662243344,
   "first": "2026-10-02",
-  "last": "2026-12-24"
+  "last": "2026-12-25"
  },
  "stats_live": {
-  "days": 53,
-  "active_days": 30,
-  "total_return": -0.02124584144803232,
+  "days": 54,
+  "active_days": 31,
+  "total_return": -0.05880661388603181,
   "cagr": null,
-  "sharpe": -0.121284555860153,
+  "sharpe": -0.6224594719731141,
   "max_drawdown": -0.14780288279882114,
-  "hit_rate": 0.5666666666666667,
+  "hit_rate": 0.5483870967741935,
   "best_day": 0.0578934565450715,
   "worst_day": -0.0655520662243344,
   "first": "2026-10-12",
-  "last": "2026-12-24"
+  "last": "2026-12-25"
  },
  "stats_backtest": {
   "days": 6,
@@ -48,17 +48,17 @@
   "last": "2026-10-09"
  },
  "bm_live": {
-  "days": 53,
-  "active_days": 53,
-  "total_return": -0.09551602869021036,
+  "days": 54,
+  "active_days": 54,
+  "total_return": -0.09721916296334698,
   "cagr": null,
-  "sharpe": -1.7297615661547403,
+  "sharpe": -1.748500371906816,
   "max_drawdown": -0.13128157404210017,
-  "hit_rate": 0.4716981132075472,
+  "hit_rate": 0.46296296296296297,
   "best_day": 0.04122973,
   "worst_day": -0.03634449,
   "first": "2026-10-12",
-  "last": "2026-12-24"
+  "last": "2026-12-25"
  },
  "bm_backtest": {
   "days": 6,
@@ -487,6 +487,13 @@
    "reconstructed": false,
    "n_trades": 0,
    "bm": 0.01324273
+  },
+  {
+   "date": "2026-12-25",
+   "ret": -0.038376105081963874,
+   "reconstructed": false,
+   "n_trades": 1,
+   "bm": -0.00188299
   }
  ],
  "trades": [
@@ -1083,6 +1090,17 @@
    "exit_price": 12.21,
    "ret": -0.03662,
    "gap": 0.0374
+  },
+  {
+   "date": "2026-12-25",
+   "ticker": "ISCTR",
+   "side": "SHORT",
+   "entry_time": "10:01 open",
+   "entry_price": 13.11,
+   "exit_time": "closing auction",
+   "exit_price": 13.6,
+   "ret": -0.03838,
+   "gap": 0.0162
   }
  ],
  "holdings": null

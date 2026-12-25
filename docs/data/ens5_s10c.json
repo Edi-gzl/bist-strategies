@@ -8,32 +8,32 @@
  ],
  "live_start": "2026-10-02",
  "recorded_from": "2026-10-12",
- "last_session": "2026-12-24",
+ "last_session": "2026-12-25",
  "stats": {
-  "days": 110,
-  "active_days": 109,
-  "total_return": 0.0597307996671137,
+  "days": 111,
+  "active_days": 110,
+  "total_return": 0.05952203334986539,
   "cagr": null,
-  "sharpe": 0.8760164483665563,
+  "sharpe": 0.8693978549162102,
   "max_drawdown": -0.0623109571471816,
-  "hit_rate": 0.5963302752293578,
+  "hit_rate": 0.5909090909090909,
   "best_day": 0.0241494701050248,
   "worst_day": -0.0358389639118445,
   "first": "2026-07-22",
-  "last": "2026-12-24"
+  "last": "2026-12-25"
  },
  "stats_live": {
-  "days": 53,
-  "active_days": 52,
-  "total_return": -0.000730019112004876,
+  "days": 54,
+  "active_days": 53,
+  "total_return": -0.0009268746850544796,
   "cagr": null,
-  "sharpe": 0.04286918584953964,
+  "sharpe": 0.03576541572809975,
   "max_drawdown": -0.06231095714718171,
-  "hit_rate": 0.5769230769230769,
+  "hit_rate": 0.5660377358490566,
   "best_day": 0.0184623481688868,
   "worst_day": -0.0204505107051351,
   "first": "2026-10-12",
-  "last": "2026-12-24"
+  "last": "2026-12-25"
  },
  "stats_backtest": {
   "days": 57,
@@ -49,17 +49,17 @@
   "last": "2026-10-09"
  },
  "bm_live": {
-  "days": 53,
-  "active_days": 53,
-  "total_return": -0.09551602869021036,
+  "days": 54,
+  "active_days": 54,
+  "total_return": -0.09721916296334698,
   "cagr": null,
-  "sharpe": -1.7297615661547403,
+  "sharpe": -1.748500371906816,
   "max_drawdown": -0.13128157404210017,
-  "hit_rate": 0.4716981132075472,
+  "hit_rate": 0.46296296296296297,
   "best_day": 0.04122973,
   "worst_day": -0.03634449,
   "first": "2026-10-12",
-  "last": "2026-12-24"
+  "last": "2026-12-25"
  },
  "bm_backtest": {
   "days": 57,
@@ -845,6 +845,13 @@
    "reconstructed": false,
    "n_trades": 3,
    "bm": 0.01324273
+  },
+  {
+   "date": "2026-12-25",
+   "ret": -0.0001969993863668,
+   "reconstructed": false,
+   "n_trades": 6,
+   "bm": -0.00188299
   }
  ],
  "trades": [
@@ -6794,10 +6801,10 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 33.46,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
-   "note": "pending (S10c sizing set at execution)"
+   "exit_time": "opening auction 2026-12-25",
+   "exit_price": 33.58,
+   "ret": 0.00359,
+   "note": ""
   },
   {
    "date": "2026-12-24",
@@ -6805,10 +6812,10 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 180.5,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
-   "note": "pending (S10c sizing set at execution)"
+   "exit_time": "opening auction 2026-12-25",
+   "exit_price": 179.3,
+   "ret": -0.00665,
+   "note": ""
   },
   {
    "date": "2026-12-24",
@@ -6816,10 +6823,76 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 348.25,
+   "exit_time": "opening auction 2026-12-25",
+   "exit_price": 348.75,
+   "ret": 0.00144,
+   "note": ""
+  },
+  {
+   "date": "2026-12-25",
+   "ticker": "ALARK",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 105.2,
    "exit_time": "next opening auction",
    "exit_price": null,
    "ret": null,
    "note": "pending (S10c sizing set at execution)"
+  },
+  {
+   "date": "2026-12-25",
+   "ticker": "HEKTS",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 1.46,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "note": "pending (S10c sizing set at execution)"
+  },
+  {
+   "date": "2026-12-25",
+   "ticker": "ODAS",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 3.25,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "note": "pending (S10c sizing set at execution)"
+  },
+  {
+   "date": "2026-12-25",
+   "ticker": "AKSEN",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 60.7,
+   "exit_time": "closing auction",
+   "exit_price": 61.2,
+   "ret": -0.00824,
+   "note": "short leg halved (momentum streak)"
+  },
+  {
+   "date": "2026-12-25",
+   "ticker": "ENJSA",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 105.5,
+   "exit_time": "closing auction",
+   "exit_price": 104.7,
+   "ret": 0.00758,
+   "note": "short leg halved (momentum streak)"
+  },
+  {
+   "date": "2026-12-25",
+   "ticker": "TRALT",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 33.1,
+   "exit_time": "closing auction",
+   "exit_price": 32.64,
+   "ret": 0.0139,
+   "note": "short leg halved (momentum streak)"
   }
  ],
  "holdings": null
