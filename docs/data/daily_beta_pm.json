@@ -12,9 +12,9 @@
  "stats": {
   "days": 112,
   "active_days": 111,
-  "total_return": 0.024863840978801344,
+  "total_return": 0.024863837937814104,
   "cagr": null,
-  "sharpe": 0.35982897007439485,
+  "sharpe": 0.35982894009255517,
   "max_drawdown": -0.1361998812712314,
   "hit_rate": 0.5315315315315315,
   "best_day": 0.04430282798936428,
@@ -25,9 +25,9 @@
  "stats_live": {
   "days": 55,
   "active_days": 54,
-  "total_return": 0.040452193793648394,
+  "total_return": 0.040452190706407265,
   "cagr": null,
-  "sharpe": 0.9598219867803232,
+  "sharpe": 0.959821925167763,
   "max_drawdown": -0.11108477215417667,
   "hit_rate": 0.6111111111111112,
   "best_day": 0.027176434186477604,
@@ -855,7 +855,7 @@
   },
   {
    "date": "2026-12-28",
-   "ret": 0.011074879743614006,
+   "ret": 0.011074876743541684,
    "reconstructed": false,
    "n_trades": 6,
    "bm": -0.00272725
@@ -8161,9 +8161,9 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 687.5,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
+   "exit_time": "opening auction 2026-12-29",
+   "exit_price": 689.5,
+   "ret": 0.00291,
    "residual": 0.0202
   },
   {
@@ -8172,9 +8172,9 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 80.85,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
+   "exit_time": "opening auction 2026-12-29",
+   "exit_price": 81.5,
+   "ret": 0.00804,
    "residual": 0.01551
   },
   {
@@ -8183,9 +8183,9 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 351.0,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
+   "exit_time": "opening auction 2026-12-29",
+   "exit_price": 347.0,
+   "ret": -0.0114,
    "residual": 0.02832
   },
   {
