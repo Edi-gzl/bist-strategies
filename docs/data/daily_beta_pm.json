@@ -8,32 +8,32 @@
  ],
  "live_start": "2026-10-02",
  "recorded_from": "2026-10-12",
- "last_session": "2026-12-25",
+ "last_session": "2026-12-28",
  "stats": {
-  "days": 111,
-  "active_days": 110,
-  "total_return": 0.013637922879345954,
+  "days": 112,
+  "active_days": 111,
+  "total_return": 0.024863840978801344,
   "cagr": null,
-  "sharpe": 0.24893631231423824,
+  "sharpe": 0.35982897007439485,
   "max_drawdown": -0.1361998812712314,
-  "hit_rate": 0.5272727272727272,
+  "hit_rate": 0.5315315315315315,
   "best_day": 0.04430282798936428,
   "worst_day": -0.046071339409629854,
   "first": "2026-07-23",
-  "last": "2026-12-25"
+  "last": "2026-12-28"
  },
  "stats_live": {
-  "days": 54,
-  "active_days": 53,
-  "total_return": 0.029055527576240303,
+  "days": 55,
+  "active_days": 54,
+  "total_return": 0.040452193793648394,
   "cagr": null,
-  "sharpe": 0.7316953127674048,
+  "sharpe": 0.9598219867803232,
   "max_drawdown": -0.11108477215417667,
-  "hit_rate": 0.6037735849056604,
+  "hit_rate": 0.6111111111111112,
   "best_day": 0.027176434186477604,
   "worst_day": -0.03319357570346615,
   "first": "2026-10-12",
-  "last": "2026-12-25"
+  "last": "2026-12-28"
  },
  "stats_backtest": {
   "days": 57,
@@ -49,17 +49,17 @@
   "last": "2026-10-09"
  },
  "bm_live": {
-  "days": 54,
-  "active_days": 54,
-  "total_return": -0.09721995890924173,
+  "days": 55,
+  "active_days": 55,
+  "total_return": -0.09967879771255772,
   "cagr": null,
-  "sharpe": -1.7485164939545461,
+  "sharpe": -1.7822779890046907,
   "max_drawdown": -0.13128157404210017,
-  "hit_rate": 0.46296296296296297,
+  "hit_rate": 0.45454545454545453,
   "best_day": 0.04122973,
   "worst_day": -0.03634449,
   "first": "2026-10-12",
-  "last": "2026-12-25"
+  "last": "2026-12-28"
  },
  "bm_backtest": {
   "days": 57,
@@ -852,6 +852,13 @@
    "reconstructed": false,
    "n_trades": 6,
    "bm": -0.00188387
+  },
+  {
+   "date": "2026-12-28",
+   "ret": 0.011074879743614006,
+   "reconstructed": false,
+   "n_trades": 6,
+   "bm": -0.00272363
   }
  ],
  "trades": [
@@ -8088,9 +8095,9 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 18.76,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
+   "exit_time": "opening auction 2026-12-28",
+   "exit_price": 18.7,
+   "ret": -0.0032,
    "residual": 0.02751
   },
   {
@@ -8099,9 +8106,9 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 13.6,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
+   "exit_time": "opening auction 2026-12-28",
+   "exit_price": 13.56,
+   "ret": -0.00294,
    "residual": 0.04835
   },
   {
@@ -8110,9 +8117,9 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 10.78,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
+   "exit_time": "opening auction 2026-12-28",
+   "exit_price": 10.9,
+   "ret": 0.01113,
    "residual": 0.03001
   },
   {
@@ -8147,6 +8154,72 @@
    "exit_price": 164.0,
    "ret": 0.01561,
    "residual": -0.02775
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "BRSAN",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 687.5,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "residual": 0.0202
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "TCELL",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 80.85,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "residual": 0.01551
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "TUPRS",
+   "side": "LONG",
+   "entry_time": "closing auction",
+   "entry_price": 351.0,
+   "exit_time": "next opening auction",
+   "exit_price": null,
+   "ret": null,
+   "residual": 0.02832
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "DOAS",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 94.7,
+   "exit_time": "closing auction",
+   "exit_price": 92.8,
+   "ret": 0.02006,
+   "residual": -0.027
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "KRDMD",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 32.18,
+   "exit_time": "closing auction",
+   "exit_price": 31.48,
+   "ret": 0.02175,
+   "residual": -0.03558
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "TKFEN",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 175.5,
+   "exit_time": "closing auction",
+   "exit_price": 171.0,
+   "ret": 0.02564,
+   "residual": -0.02394
   }
  ],
  "holdings": null
