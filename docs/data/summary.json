@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T22:09:14+00:00",
+ "generated_at": "2026-12-29T22:39:08+00:00",
  "live_start": "2026-10-02",
  "recorded_from": "2026-10-12",
  "last_session": "2026-12-29",
@@ -279,7 +279,7 @@
       "exit_time": "next opening auction",
       "exit_price": null,
       "ret": null,
-      "residual": 0.05136
+      "residual": 0.05135
      },
      {
       "date": "2026-12-29",
@@ -301,7 +301,7 @@
       "exit_time": "next opening auction",
       "exit_price": null,
       "ret": null,
-      "residual": 0.03835
+      "residual": 0.03838
      },
      {
       "date": "2026-12-29",
