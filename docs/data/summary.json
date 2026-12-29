@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T00:37:08+00:00",
+ "generated_at": "2026-12-29T01:03:55+00:00",
  "live_start": "2026-10-02",
  "recorded_from": "2026-10-12",
  "last_session": "2026-12-28",
@@ -312,7 +312,7 @@
       "exit_time": "closing auction",
       "exit_price": 92.8,
       "ret": 0.02006,
-      "residual": -0.027
+      "residual": -0.02701
      },
      {
       "date": "2026-12-28",
@@ -323,7 +323,7 @@
       "exit_time": "closing auction",
       "exit_price": 31.48,
       "ret": 0.02175,
-      "residual": -0.03558
+      "residual": -0.03556
      },
      {
       "date": "2026-12-28",
@@ -334,7 +334,7 @@
       "exit_time": "closing auction",
       "exit_price": 171.0,
       "ret": 0.02564,
-      "residual": -0.02394
+      "residual": -0.02392
      }
     ]
    }
