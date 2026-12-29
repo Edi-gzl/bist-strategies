@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T01:03:55+00:00",
+ "generated_at": "2026-12-29T01:23:44+00:00",
  "live_start": "2026-10-02",
  "recorded_from": "2026-10-12",
  "last_session": "2026-12-28",
@@ -50,11 +50,11 @@
    "bm_live": {
     "days": 55,
     "active_days": 55,
-    "total_return": -0.09967879771255772,
+    "total_return": -0.09443341997881027,
     "cagr": null,
-    "sharpe": -1.7822779890046907,
+    "sharpe": -1.6753364747042885,
     "max_drawdown": -0.13128157404210017,
-    "hit_rate": 0.45454545454545453,
+    "hit_rate": 0.4727272727272727,
     "best_day": 0.04122973,
     "worst_day": -0.03634449,
     "first": "2026-10-12",
@@ -124,11 +124,11 @@
    "bm_live": {
     "days": 55,
     "active_days": 55,
-    "total_return": -0.09967879771255772,
+    "total_return": -0.09443341997881027,
     "cagr": null,
-    "sharpe": -1.7822779890046907,
+    "sharpe": -1.6753364747042885,
     "max_drawdown": -0.13128157404210017,
-    "hit_rate": 0.45454545454545453,
+    "hit_rate": 0.4727272727272727,
     "best_day": 0.04122973,
     "worst_day": -0.03634449,
     "first": "2026-10-12",
@@ -243,11 +243,11 @@
    "bm_live": {
     "days": 55,
     "active_days": 55,
-    "total_return": -0.09967879771255772,
+    "total_return": -0.09443341997881027,
     "cagr": null,
-    "sharpe": -1.7822779890046907,
+    "sharpe": -1.6753364747042885,
     "max_drawdown": -0.13128157404210017,
-    "hit_rate": 0.45454545454545453,
+    "hit_rate": 0.4727272727272727,
     "best_day": 0.04122973,
     "worst_day": -0.03634449,
     "first": "2026-10-12",
@@ -312,7 +312,7 @@
       "exit_time": "closing auction",
       "exit_price": 92.8,
       "ret": 0.02006,
-      "residual": -0.02701
+      "residual": -0.027
      },
      {
       "date": "2026-12-28",
@@ -323,7 +323,7 @@
       "exit_time": "closing auction",
       "exit_price": 31.48,
       "ret": 0.02175,
-      "residual": -0.03556
+      "residual": -0.03558
      },
      {
       "date": "2026-12-28",
@@ -334,7 +334,7 @@
       "exit_time": "closing auction",
       "exit_price": 171.0,
       "ret": 0.02564,
-      "residual": -0.02392
+      "residual": -0.02394
      }
     ]
    }
@@ -384,11 +384,11 @@
    "bm_live": {
     "days": 55,
     "active_days": 55,
-    "total_return": -0.09967879771255772,
+    "total_return": -0.09443341997881027,
     "cagr": null,
-    "sharpe": -1.7822779890046907,
+    "sharpe": -1.6753364747042885,
     "max_drawdown": -0.13128157404210017,
-    "hit_rate": 0.45454545454545453,
+    "hit_rate": 0.4727272727272727,
     "best_day": 0.04122973,
     "worst_day": -0.03634449,
     "first": "2026-10-12",
@@ -458,11 +458,11 @@
    "bm_live": {
     "days": 55,
     "active_days": 55,
-    "total_return": -0.09967879771255772,
+    "total_return": -0.09443341997881027,
     "cagr": null,
-    "sharpe": -1.7822779890046907,
+    "sharpe": -1.6753364747042885,
     "max_drawdown": -0.13128157404210017,
-    "hit_rate": 0.45454545454545453,
+    "hit_rate": 0.4727272727272727,
     "best_day": 0.04122973,
     "worst_day": -0.03634449,
     "first": "2026-10-12",
@@ -532,11 +532,11 @@
    "bm_live": {
     "days": 55,
     "active_days": 55,
-    "total_return": -0.09967879771255772,
+    "total_return": -0.09443341997881027,
     "cagr": null,
-    "sharpe": -1.7822779890046907,
+    "sharpe": -1.6753364747042885,
     "max_drawdown": -0.13128157404210017,
-    "hit_rate": 0.45454545454545453,
+    "hit_rate": 0.4727272727272727,
     "best_day": 0.04122973,
     "worst_day": -0.03634449,
     "first": "2026-10-12",
@@ -673,11 +673,11 @@
    "bm_live": {
     "days": 55,
     "active_days": 55,
-    "total_return": -0.09967879771255772,
+    "total_return": -0.09443341997881027,
     "cagr": null,
-    "sharpe": -1.7822779890046907,
+    "sharpe": -1.6753364747042885,
     "max_drawdown": -0.13128157404210017,
-    "hit_rate": 0.45454545454545453,
+    "hit_rate": 0.4727272727272727,
     "best_day": 0.04122973,
     "worst_day": -0.03634449,
     "first": "2026-10-12",

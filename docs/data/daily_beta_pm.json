@@ -51,11 +51,11 @@
  "bm_live": {
   "days": 55,
   "active_days": 55,
-  "total_return": -0.09967879771255772,
+  "total_return": -0.09443341997881027,
   "cagr": null,
-  "sharpe": -1.7822779890046907,
+  "sharpe": -1.6753364747042885,
   "max_drawdown": -0.13128157404210017,
-  "hit_rate": 0.45454545454545453,
+  "hit_rate": 0.4727272727272727,
   "best_day": 0.04122973,
   "worst_day": -0.03634449,
   "first": "2026-10-12",
@@ -858,7 +858,7 @@
    "ret": 0.011074879743614006,
    "reconstructed": false,
    "n_trades": 6,
-   "bm": -0.00272363
+   "bm": 0.00308662
   }
  ],
  "trades": [
@@ -8197,7 +8197,7 @@
    "exit_time": "closing auction",
    "exit_price": 92.8,
    "ret": 0.02006,
-   "residual": -0.02701
+   "residual": -0.027
   },
   {
    "date": "2026-12-28",
@@ -8208,7 +8208,7 @@
    "exit_time": "closing auction",
    "exit_price": 31.48,
    "ret": 0.02175,
-   "residual": -0.03556
+   "residual": -0.03558
   },
   {
    "date": "2026-12-28",
@@ -8219,7 +8219,7 @@
    "exit_time": "closing auction",
    "exit_price": 171.0,
    "ret": 0.02564,
-   "residual": -0.02392
+   "residual": -0.02394
   }
  ],
  "holdings": null
