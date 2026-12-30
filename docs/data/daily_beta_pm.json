@@ -12,9 +12,9 @@
  "stats": {
   "days": 113,
   "active_days": 112,
-  "total_return": 0.00471454594938403,
+  "total_return": 0.004714552989460552,
   "cagr": null,
-  "sharpe": 0.1576723723760877,
+  "sharpe": 0.1576724423002484,
   "max_drawdown": -0.1361998812712314,
   "hit_rate": 0.5267857142857143,
   "best_day": 0.04430282798936428,
@@ -25,9 +25,9 @@
  "stats_live": {
   "days": 56,
   "active_days": 55,
-  "total_return": 0.019996424569972193,
+  "total_return": 0.019996431717129504,
   "cagr": null,
-  "sharpe": 0.5203844882335701,
+  "sharpe": 0.5203846390913648,
   "max_drawdown": -0.11108477215417667,
   "hit_rate": 0.6,
   "best_day": 0.027176434186477604,
@@ -51,9 +51,9 @@
  "bm_live": {
   "days": 56,
   "active_days": 56,
-  "total_return": -0.06441220073488674,
+  "total_return": -0.06441379429763028,
   "cagr": null,
-  "sharpe": -1.0022148053884161,
+  "sharpe": -1.0022495881116111,
   "max_drawdown": -0.13128157404210017,
   "hit_rate": 0.4642857142857143,
   "best_day": 0.04122973,
@@ -862,10 +862,10 @@
   },
   {
    "date": "2026-12-29",
-   "ret": -0.019660457557926524,
+   "ret": -0.0196604506886466,
    "reconstructed": false,
    "n_trades": 6,
-   "bm": 0.0391749
+   "bm": 0.03917313
   }
  ],
  "trades": [
@@ -8234,10 +8234,10 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 397.5,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
-   "residual": 0.05136
+   "exit_time": "opening auction 2026-12-30",
+   "exit_price": 397.5,
+   "ret": 0.0,
+   "residual": 0.05135
   },
   {
    "date": "2026-12-29",
@@ -8245,9 +8245,9 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 61.3,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
+   "exit_time": "opening auction 2026-12-30",
+   "exit_price": 61.75,
+   "ret": 0.00734,
    "residual": 0.03583
   },
   {
@@ -8256,10 +8256,10 @@
    "side": "LONG",
    "entry_time": "closing auction",
    "entry_price": 11.74,
-   "exit_time": "next opening auction",
-   "exit_price": null,
-   "ret": null,
-   "residual": 0.03835
+   "exit_time": "opening auction 2026-12-30",
+   "exit_price": 11.7,
+   "ret": -0.00341,
+   "residual": 0.03838
   },
   {
    "date": "2026-12-29",
