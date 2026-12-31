@@ -7,32 +7,32 @@
  ],
  "live_start": "2026-10-02",
  "recorded_from": "2026-10-12",
- "last_session": "2026-12-30",
+ "last_session": "2026-12-31",
  "stats": {
-  "days": 4767,
-  "active_days": 4593,
-  "total_return": 26.172378568740438,
-  "cagr": 0.1907289584472518,
-  "sharpe": 0.7431964028499676,
+  "days": 4768,
+  "active_days": 4594,
+  "total_return": 26.571859215954326,
+  "cagr": 0.19160417042824895,
+  "sharpe": 0.745726151405718,
   "max_drawdown": -0.505397996492563,
-  "hit_rate": 0.5183975615066405,
+  "hit_rate": 0.5185023944275141,
   "best_day": 0.09937886037252985,
   "worst_day": -0.16513754172159267,
   "first": "2008-05-16",
-  "last": "2026-12-30"
+  "last": "2026-12-31"
  },
  "stats_live": {
-  "days": 57,
-  "active_days": 54,
-  "total_return": -0.10075621402118529,
+  "days": 58,
+  "active_days": 55,
+  "total_return": -0.08753578546293062,
   "cagr": null,
-  "sharpe": -1.35833460833849,
+  "sharpe": -1.1323409490595113,
   "max_drawdown": -0.17342892046533365,
-  "hit_rate": 0.4074074074074074,
+  "hit_rate": 0.41818181818181815,
   "best_day": 0.05275180183691656,
   "worst_day": -0.05530361103630535,
   "first": "2026-10-12",
-  "last": "2026-12-30"
+  "last": "2026-12-31"
  },
  "stats_backtest": {
   "days": 4710,
@@ -48,17 +48,17 @@
   "last": "2026-10-09"
  },
  "bm_live": {
-  "days": 57,
-  "active_days": 57,
-  "total_return": -0.06107122546051735,
+  "days": 58,
+  "active_days": 58,
+  "total_return": -0.04105742344180674,
   "cagr": null,
-  "sharpe": -0.9326849484373106,
+  "sharpe": -0.5597199566797911,
   "max_drawdown": -0.13128157404210017,
-  "hit_rate": 0.47368421052631576,
+  "hit_rate": 0.4827586206896552,
   "best_day": 0.04122973,
   "worst_day": -0.03634449,
   "first": "2026-10-12",
-  "last": "2026-12-30"
+  "last": "2026-12-31"
  },
  "bm_backtest": {
   "days": 4710,
@@ -33443,6 +33443,13 @@
    "reconstructed": false,
    "n_trades": 5,
    "bm": 0.0035727
+  },
+  {
+   "date": "2026-12-31",
+   "ret": 0.014701718003938538,
+   "reconstructed": false,
+   "n_trades": 2,
+   "bm": 0.02131557
   }
  ],
  "trades": [
@@ -38172,6 +38179,28 @@
    "weight": 0.2,
    "entry_time": "closing auction",
    "entry_price": 343.0,
+   "exit_time": null,
+   "exit_price": null,
+   "ret": null
+  },
+  {
+   "date": "2026-12-31",
+   "ticker": "BRSAN",
+   "side": "BUY",
+   "weight": 0.2,
+   "entry_time": "closing auction",
+   "entry_price": 648.0,
+   "exit_time": null,
+   "exit_price": null,
+   "ret": null
+  },
+  {
+   "date": "2026-12-31",
+   "ticker": "ALARK",
+   "side": "SELL",
+   "weight": 0.0,
+   "entry_time": "closing auction",
+   "entry_price": 109.2,
    "exit_time": null,
    "exit_price": null,
    "ret": null

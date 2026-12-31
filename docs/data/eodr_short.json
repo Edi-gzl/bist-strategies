@@ -5,32 +5,32 @@
  "deviations": [],
  "live_start": "2026-10-02",
  "recorded_from": "2026-10-12",
- "last_session": "2026-12-30",
+ "last_session": "2026-12-31",
  "stats": {
-  "days": 63,
-  "active_days": 41,
-  "total_return": 0.07084171119183824,
+  "days": 64,
+  "active_days": 42,
+  "total_return": -0.03879727484480988,
   "cagr": null,
-  "sharpe": 1.3836632141487348,
-  "max_drawdown": -0.08745980408295784,
-  "hit_rate": 0.7317073170731707,
+  "sharpe": -0.3742065984244366,
+  "max_drawdown": -0.10438891862975941,
+  "hit_rate": 0.7142857142857143,
   "best_day": 0.023598982516243594,
-  "worst_day": -0.06518663312330142,
+  "worst_day": -0.10238580071243286,
   "first": "2026-10-02",
-  "last": "2026-12-30"
+  "last": "2026-12-31"
  },
  "stats_live": {
-  "days": 57,
-  "active_days": 38,
-  "total_return": 0.09382214560399293,
+  "days": 58,
+  "active_days": 39,
+  "total_return": -0.018169710610663192,
   "cagr": null,
-  "sharpe": 1.8958035926565633,
-  "max_drawdown": -0.08745980408295784,
-  "hit_rate": 0.7631578947368421,
+  "sharpe": -0.09882300669376387,
+  "max_drawdown": -0.10438891862975941,
+  "hit_rate": 0.7435897435897436,
   "best_day": 0.023598982516243594,
-  "worst_day": -0.06518663312330142,
+  "worst_day": -0.10238580071243286,
   "first": "2026-10-12",
-  "last": "2026-12-30"
+  "last": "2026-12-31"
  },
  "stats_backtest": {
   "days": 6,
@@ -46,17 +46,17 @@
   "last": "2026-10-09"
  },
  "bm_live": {
-  "days": 57,
-  "active_days": 57,
-  "total_return": -0.06107122546051735,
+  "days": 58,
+  "active_days": 58,
+  "total_return": -0.04105742344180674,
   "cagr": null,
-  "sharpe": -0.9326849484373106,
+  "sharpe": -0.5597199566797911,
   "max_drawdown": -0.13128157404210017,
-  "hit_rate": 0.47368421052631576,
+  "hit_rate": 0.4827586206896552,
   "best_day": 0.04122973,
   "worst_day": -0.03634449,
   "first": "2026-10-12",
-  "last": "2026-12-30"
+  "last": "2026-12-31"
  },
  "bm_backtest": {
   "days": 6,
@@ -513,6 +513,13 @@
    "reconstructed": false,
    "n_trades": 1,
    "bm": 0.0035727
+  },
+  {
+   "date": "2026-12-31",
+   "ret": -0.10238580071243286,
+   "reconstructed": false,
+   "n_trades": 1,
+   "bm": 0.02131557
   }
  ],
  "trades": [
@@ -1006,6 +1013,18 @@
    "exit_price": 81.3,
    "ret": -0.00223,
    "z": -2.22,
+   "fallback_rank": 1
+  },
+  {
+   "date": "2026-12-31",
+   "ticker": "ASTOR",
+   "side": "SHORT",
+   "entry_time": "first 1-min open after 16:00",
+   "entry_price": 137.1,
+   "exit_time": "closing auction",
+   "exit_price": 151.0,
+   "ret": -0.10239,
+   "z": -3.63,
    "fallback_rank": 1
   }
  ],

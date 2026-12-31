@@ -7,32 +7,32 @@
  ],
  "live_start": "2026-10-02",
  "recorded_from": "2026-10-12",
- "last_session": "2026-12-30",
+ "last_session": "2026-12-31",
  "stats": {
-  "days": 63,
-  "active_days": 38,
-  "total_return": -0.09886637243704954,
+  "days": 64,
+  "active_days": 39,
+  "total_return": -0.1203855101182536,
   "cagr": null,
-  "sharpe": -1.0593769421355455,
-  "max_drawdown": -0.1505368521916538,
-  "hit_rate": 0.5526315789473685,
+  "sharpe": -1.3193531602968658,
+  "max_drawdown": -0.16666380927845004,
+  "hit_rate": 0.5384615384615384,
   "best_day": 0.0578934565450715,
   "worst_day": -0.0655520662243344,
   "first": "2026-10-02",
-  "last": "2026-12-30"
+  "last": "2026-12-31"
  },
  "stats_live": {
-  "days": 57,
-  "active_days": 33,
-  "total_return": -0.07840187519204855,
+  "days": 58,
+  "active_days": 34,
+  "total_return": -0.10040970658117998,
   "cagr": null,
-  "sharpe": -0.861129738010761,
-  "max_drawdown": -0.15053685219165347,
-  "hit_rate": 0.5454545454545454,
+  "sharpe": -1.143271076858975,
+  "max_drawdown": -0.1666638092784497,
+  "hit_rate": 0.5294117647058824,
   "best_day": 0.0578934565450715,
   "worst_day": -0.0655520662243344,
   "first": "2026-10-12",
-  "last": "2026-12-30"
+  "last": "2026-12-31"
  },
  "stats_backtest": {
   "days": 6,
@@ -48,17 +48,17 @@
   "last": "2026-10-09"
  },
  "bm_live": {
-  "days": 57,
-  "active_days": 57,
-  "total_return": -0.06107122546051735,
+  "days": 58,
+  "active_days": 58,
+  "total_return": -0.04105742344180674,
   "cagr": null,
-  "sharpe": -0.9326849484373106,
+  "sharpe": -0.5597199566797911,
   "max_drawdown": -0.13128157404210017,
-  "hit_rate": 0.47368421052631576,
+  "hit_rate": 0.4827586206896552,
   "best_day": 0.04122973,
   "worst_day": -0.03634449,
   "first": "2026-10-12",
-  "last": "2026-12-30"
+  "last": "2026-12-31"
  },
  "bm_backtest": {
   "days": 6,
@@ -515,6 +515,13 @@
    "reconstructed": false,
    "n_trades": 2,
    "bm": 0.0035727
+  },
+  {
+   "date": "2026-12-31",
+   "ret": -0.023880073967943005,
+   "reconstructed": false,
+   "n_trades": 2,
+   "bm": 0.02131557
   }
  ],
  "trades": [
@@ -1166,6 +1173,28 @@
    "exit_price": 343.0,
    "ret": -0.00246,
    "gap": 0.0171
+  },
+  {
+   "date": "2026-12-31",
+   "ticker": "TRMET",
+   "side": "SHORT",
+   "entry_time": "10:01 open",
+   "entry_price": 105.1,
+   "exit_time": "closing auction",
+   "exit_price": 107.1,
+   "ret": -0.02003,
+   "gap": 0.0183
+  },
+  {
+   "date": "2026-12-31",
+   "ticker": "TUPRS",
+   "side": "SHORT",
+   "entry_time": "10:01 open",
+   "entry_price": 364.75,
+   "exit_time": "closing auction",
+   "exit_price": 374.5,
+   "ret": -0.02773,
+   "gap": 0.0189
   }
  ],
  "holdings": null
