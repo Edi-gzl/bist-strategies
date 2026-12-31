@@ -12,9 +12,9 @@
  "stats": {
   "days": 114,
   "active_days": 113,
-  "total_return": 0.0015703628586027918,
+  "total_return": 0.0010664947945577818,
   "cagr": null,
-  "sharpe": 0.12568197059620934,
+  "sharpe": 0.12066191412374312,
   "max_drawdown": -0.1361998812712314,
   "hit_rate": 0.5221238938053098,
   "best_day": 0.04430282798936428,
@@ -25,9 +25,9 @@
  "stats_live": {
   "days": 57,
   "active_days": 56,
-  "total_return": 0.016804417921198356,
+  "total_return": 0.016292885938454793,
   "cagr": null,
-  "sharpe": 0.4506858120091189,
+  "sharpe": 0.44020716125437603,
   "max_drawdown": -0.11108477215417667,
   "hit_rate": 0.5892857142857143,
   "best_day": 0.027176434186477604,
@@ -869,7 +869,7 @@
   },
   {
    "date": "2026-12-30",
-   "ret": -0.003129436237887176,
+   "ret": -0.00363093993617212,
    "reconstructed": false,
    "n_trades": 6,
    "bm": 0.00356828
@@ -8343,18 +8343,7 @@
    "exit_time": "closing auction",
    "exit_price": 105.4,
    "ret": -0.00958,
-   "residual": -0.04363
-  },
-  {
-   "date": "2026-12-30",
-   "ticker": "THYAO",
-   "side": "SHORT",
-   "entry_time": "opening auction",
-   "entry_price": 341.75,
-   "exit_time": "closing auction",
-   "exit_price": 343.0,
-   "ret": -0.00366,
-   "residual": -0.02413
+   "residual": -0.04364
   },
   {
    "date": "2026-12-30",
@@ -8365,7 +8354,18 @@
    "exit_time": "closing auction",
    "exit_price": 173.3,
    "ret": -0.00347,
-   "residual": -0.03032
+   "residual": -0.0303
+  },
+  {
+   "date": "2026-12-30",
+   "ticker": "TRALT",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 33.0,
+   "exit_time": "closing auction",
+   "exit_price": 33.22,
+   "ret": -0.00667,
+   "residual": -0.0246
   }
  ],
  "holdings": null

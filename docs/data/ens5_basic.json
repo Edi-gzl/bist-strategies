@@ -7566,10 +7566,10 @@
   },
   {
    "date": "2026-12-30",
-   "ticker": "HEKTS",
+   "ticker": "SASA",
    "side": "LONG",
    "entry_time": "closing auction",
-   "entry_price": 1.52,
+   "entry_price": 1.29,
    "exit_time": "next opening auction",
    "exit_price": null,
    "ret": null,
