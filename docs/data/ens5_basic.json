@@ -12,9 +12,9 @@
  "stats": {
   "days": 115,
   "active_days": 114,
-  "total_return": 0.17181740698940806,
+  "total_return": 0.1741709663759199,
   "cagr": null,
-  "sharpe": 2.1447473282590224,
+  "sharpe": 2.17283314633833,
   "max_drawdown": -0.06219827627501995,
   "hit_rate": 0.631578947368421,
   "best_day": 0.026707401254871,
@@ -25,9 +25,9 @@
  "stats_live": {
   "days": 58,
   "active_days": 57,
-  "total_return": 0.06468192091980662,
+  "total_return": 0.0668203019625222,
   "cagr": null,
-  "sharpe": 1.8834062177666513,
+  "sharpe": 1.9456296832122215,
   "max_drawdown": -0.05566607608874807,
   "hit_rate": 0.631578947368421,
   "best_day": 0.026707401254871,
@@ -876,7 +876,7 @@
   },
   {
    "date": "2026-12-31",
-   "ret": -0.0059417977361733,
+   "ret": -0.003945262270219,
    "reconstructed": false,
    "n_trades": 6,
    "bm": 0.02131557
@@ -7650,6 +7650,17 @@
   },
   {
    "date": "2026-12-31",
+   "ticker": "DOHOL",
+   "side": "SHORT",
+   "entry_time": "opening auction",
+   "entry_price": 19.24,
+   "exit_time": "closing auction",
+   "exit_price": 19.22,
+   "ret": 0.00104,
+   "note": ""
+  },
+  {
+   "date": "2026-12-31",
    "ticker": "GUBRF",
    "side": "SHORT",
    "entry_time": "opening auction",
@@ -7668,17 +7679,6 @@
    "exit_time": "closing auction",
    "exit_price": 107.1,
    "ret": -0.01229,
-   "note": ""
-  },
-  {
-   "date": "2026-12-31",
-   "ticker": "ULKER",
-   "side": "SHORT",
-   "entry_time": "opening auction",
-   "entry_price": 64.2,
-   "exit_time": "closing auction",
-   "exit_price": 65.4,
-   "ret": -0.01869,
    "note": ""
   }
  ],
