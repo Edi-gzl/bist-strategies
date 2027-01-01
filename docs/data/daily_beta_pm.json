@@ -8383,7 +8383,7 @@
    "exit_time": "next opening auction",
    "exit_price": null,
    "ret": null,
-   "residual": 0.03651
+   "residual": 0.03652
   },
   {
    "date": "2026-12-31",
@@ -8394,7 +8394,7 @@
    "exit_time": "next opening auction",
    "exit_price": null,
    "ret": null,
-   "residual": 0.03734
+   "residual": 0.03736
   },
   {
    "date": "2026-12-31",
@@ -8405,7 +8405,7 @@
    "exit_time": "next opening auction",
    "exit_price": null,
    "ret": null,
-   "residual": 0.04117
+   "residual": 0.04119
   },
   {
    "date": "2026-12-31",
